@@ -3,22 +3,46 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nguyen Luong Gia Bao</title>
+    <title>Nguyen Luong Gia Bao — Financial Technology Researcher</title>
     <meta
       name="description"
       content="Nguyen Luong Gia Bao — Undergraduate researcher in Financial Technology at University of Economics and Law, VNU-HCM. Research in asset pricing, market behavior, financial engineering, and market design."
     />
+    <meta name="author" content="Nguyen Luong Gia Bao" />
+    <meta name="theme-color" content="#173c31" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://giabao3107.github.io/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Nguyen Luong Gia Bao — Financial Technology Researcher" />
+    <meta
+      property="og:description"
+      content="Undergraduate researcher in Financial Technology at University of Economics and Law, VNU-HCM. Research in asset pricing, market behavior, financial engineering, and market design."
+    />
+    <meta property="og:url" content="https://giabao3107.github.io/" />
+    <meta property="og:image" content="https://giabao3107.github.io/assets/photo.jpg" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
     <style>
       :root {
-        --text: #1a1a1a;
-        --muted: #555555;
-        --accent: #1f3a5f;
-        --accent-soft: #eef2f7;
-        --border: #d8dee6;
-        --link: #1f3a5f;
-        --surface: #f7f8fa;
-        --max-width: 1200px;
+        --paper: #f6f1e6;
+        --paper-deep: #eee4d2;
+        --cream: #fbf8f1;
+        --ink: #16241e;
+        --ink-soft: #39473f;
+        --muted: #5f6a62;
+        --line: #d9cfbc;
+        --line-strong: #b8a98e;
+        --forest: #173c31;
+        --forest-soft: #245446;
+        --copper: #9a4b20;
+        --copper-soft: #efdfcf;
+        --max: 1160px;
+        --serif:
+          "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia,
+          "Times New Roman", serif;
+        --sans:
+          ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
       }
 
       * {
@@ -27,709 +51,1905 @@
 
       html {
         scroll-behavior: smooth;
-        scroll-padding-top: 72px;
+        scroll-padding-top: 6rem;
       }
 
       body {
-        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        color: var(--text);
         margin: 0;
-        padding: 0;
-        background-color: #ffffff;
+        color: var(--ink);
+        background-color: var(--paper);
+        background-image:
+          radial-gradient(55rem 38rem at 88% -8%, rgba(154, 75, 32, 0.1), transparent 62%),
+          radial-gradient(48rem 36rem at -12% 12%, rgba(23, 60, 49, 0.08), transparent 58%),
+          linear-gradient(rgba(23, 60, 49, 0.028) 1px, transparent 1px);
+        background-size:
+          auto,
+          auto,
+          100% 30px;
+        background-attachment: fixed, fixed, fixed;
+        font-family: var(--sans);
+        font-size: 16px;
         line-height: 1.65;
-        font-size: 17px;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
       }
 
-      /* ---------- Navigation ---------- */
-      nav {
-        position: sticky;
-        top: 0;
-        z-index: 100;
-        background: rgba(255, 255, 255, 0.96);
-        border-bottom: 1px solid var(--border);
-      }
-      nav .nav-inner {
-        width: min(94%, var(--max-width));
-        margin: 0 auto;
-        padding: 0.7rem 1.5rem;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 1rem;
-        flex-wrap: wrap;
-      }
-      nav .nav-name {
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: 1.05rem;
-        color: var(--accent);
-        font-weight: 600;
-        white-space: nowrap;
-      }
-      nav .nav-links {
-        display: flex;
-        gap: 1.1rem;
-        flex-wrap: wrap;
-      }
-      nav .nav-links a {
-        color: var(--muted);
-        text-decoration: none;
-        font-size: 0.92rem;
-      }
-      nav .nav-links a:hover {
-        color: var(--accent);
-        text-decoration: underline;
-      }
-
-      /* ---------- Layout ---------- */
-      main {
-        width: min(94%, var(--max-width));
-        margin: 0 auto;
-        padding: 0 1.5rem 3rem;
-      }
-
-      section {
-        padding: 2.2rem 0 0.4rem;
-      }
-
-      h1,
-      h2,
-      h3 {
-        font-family: Georgia, "Times New Roman", serif;
-        color: var(--accent);
-      }
-
-      h1 {
-        font-size: 2.1rem;
-        margin: 0 0 0.2rem;
-        line-height: 1.2;
-      }
-
-      h2 {
-        font-size: 1.45rem;
-        margin: 0 0 1rem;
-        padding-bottom: 0.35rem;
-        border-bottom: 2px solid var(--border);
-      }
-
-      p {
-        margin: 0.5rem 0;
+      ::selection {
+        background: var(--forest);
+        color: var(--cream);
       }
 
       a {
-        color: var(--link);
+        color: var(--copper);
+        text-underline-offset: 0.18em;
+        text-decoration-thickness: 1px;
       }
 
-      /* ---------- Profile header ---------- */
-      .profile {
+      a:hover {
+        color: var(--forest);
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--copper);
+        outline-offset: 3px;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: 1rem;
+        top: -5rem;
+        z-index: 200;
+        padding: 0.75rem 1rem;
+        background: var(--forest);
+        color: var(--cream);
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: top 0.18s ease;
+      }
+
+      .skip-link:focus {
+        top: 1rem;
+        color: var(--cream);
+      }
+
+      /* ---------- Header ---------- */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(246, 241, 230, 0.93);
+        border-bottom: 1px solid var(--line);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+
+      .site-header.is-scrolled {
+        box-shadow: 0 10px 34px rgba(22, 36, 30, 0.08);
+      }
+
+      .header-inner {
+        position: relative;
+        width: min(calc(100% - 3rem), var(--max));
+        min-height: 4.4rem;
+        margin: 0 auto;
         display: flex;
         align-items: center;
-        gap: 2rem;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 10px;
-        padding: 2rem;
-        margin-top: 1.5rem;
+        gap: 1.5rem;
       }
-      .profile img {
-        width: 200px;
-        height: 200px;
-        border-radius: 12px;
-        object-fit: cover;
-        border: 3px solid #e3e8ee;
-        flex-shrink: 0;
-      }
-      .profile .role-line {
-        font-size: 1.05rem;
-        font-weight: 600;
-        color: var(--text);
-        margin: 0.2rem 0;
-      }
-      .profile .affiliation {
-        color: var(--muted);
-        margin: 0.15rem 0;
-      }
-      .profile .contact {
-        margin-top: 0.9rem;
-        font-size: 0.95rem;
-        color: var(--muted);
-      }
-      .profile .contact a {
-        color: var(--link);
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.75rem;
+        min-width: 0;
+        color: var(--ink);
         text-decoration: none;
       }
-      .profile .contact a:hover {
-        text-decoration: underline;
-      }
-      .profile .contact .sep {
-        margin: 0 0.4rem;
-        color: #b0b6bf;
+
+      .brand:hover {
+        color: var(--forest);
       }
 
-      /* ---------- Lists ---------- */
-      ul {
-        margin: 0.6rem 0;
-        padding-left: 1.3rem;
-      }
-      ul li {
-        margin-bottom: 0.45rem;
-      }
-
-      /* ---------- Timeline (experience / education) ---------- */
-      ul.exp {
-        list-style: none;
-        margin: 0;
-        padding: 0;
-      }
-      ul.exp > li {
+      .monogram {
+        flex: 0 0 auto;
+        width: 2.25rem;
+        height: 2.25rem;
         display: grid;
-        grid-template-columns: 8.5rem 1fr;
-        column-gap: 1rem;
-        align-items: start;
-        margin: 0.7rem 0;
-        position: relative;
-        padding-left: 1.2rem;
+        place-items: center;
+        border: 1px solid var(--forest);
+        border-radius: 50%;
+        background: var(--cream);
+        color: var(--forest);
+        font-family: var(--serif);
+        font-size: 0.88rem;
+        font-weight: 700;
+        letter-spacing: 0.02em;
       }
-      ul.exp > li::before {
+
+      .brand-text {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        line-height: 1.1;
+      }
+
+      .brand-name {
+        font-family: var(--serif);
+        font-size: 1.02rem;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        white-space: nowrap;
+      }
+
+      .brand-role {
+        margin-top: 0.25rem;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 0.58rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+
+      .site-nav {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 1.15rem;
+      }
+
+      .site-nav a {
+        padding: 0.35rem 0;
+        border-bottom: 1px solid transparent;
+        color: var(--ink-soft);
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+        text-transform: uppercase;
+      }
+
+      .site-nav a:hover {
+        border-color: var(--copper);
+        color: var(--copper);
+      }
+
+      .site-nav a[aria-current="true"] {
+        border-color: var(--forest);
+        color: var(--forest);
+      }
+
+      .site-nav .nav-cv {
+        margin-left: 0.15rem;
+        padding: 0.42rem 0.72rem;
+        border: 1px solid var(--forest);
+        color: var(--forest);
+      }
+
+      .site-nav .nav-cv:hover {
+        background: var(--forest);
+        border-color: var(--forest);
+        color: var(--cream);
+      }
+
+      .nav-toggle {
+        display: none;
+        margin-left: auto;
+        align-items: center;
+        gap: 0.55rem;
+        padding: 0.42rem 0.6rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 2px;
+        background: var(--cream);
+        color: var(--forest);
+        font-family: var(--mono);
+        font-size: 0.62rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      .nav-toggle:hover {
+        border-color: var(--forest);
+      }
+
+      .nav-toggle-bars {
+        width: 1rem;
+        display: grid;
+        gap: 3px;
+      }
+
+      .nav-toggle-bars span {
+        display: block;
+        height: 1px;
+        background: currentColor;
+        transition:
+          transform 0.18s ease,
+          opacity 0.18s ease;
+      }
+
+      .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(1) {
+        transform: translateY(4px) rotate(45deg);
+      }
+
+      .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(3) {
+        transform: translateY(-4px) rotate(-45deg);
+      }
+
+      /* ---------- Page frame ---------- */
+      .page {
+        width: min(calc(100% - 3rem), var(--max));
+        margin: 0 auto;
+        padding: 3.5rem 0 0;
+        display: grid;
+        grid-template-columns: 280px minmax(0, 1fr);
+        gap: clamp(2.5rem, 6vw, 5rem);
+        align-items: start;
+      }
+
+      .profile-rail {
+        position: sticky;
+        top: 6rem;
+      }
+
+      .portrait {
+        position: relative;
+        margin: 0 0 1.5rem;
+        padding: 0.55rem;
+        background: var(--cream);
+        border: 1px solid var(--line);
+        box-shadow: 10px 10px 0 var(--paper-deep);
+      }
+
+      .portrait::after {
         content: "";
         position: absolute;
-        left: 0.3rem;
-        top: 0.55em;
-        width: 0.4rem;
-        height: 0.4rem;
-        border-radius: 50%;
-        background: var(--accent);
-        transform: translateY(-50%);
+        inset: 0.55rem;
+        border: 1px solid rgba(23, 60, 49, 0.16);
         pointer-events: none;
       }
-      ul.exp .time {
-        white-space: nowrap;
-        font-variant-numeric: tabular-nums;
-        color: var(--muted);
-        font-size: 0.95rem;
+
+      .portrait img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        filter: saturate(0.92) contrast(1.02);
       }
-      ul.exp .role {
-        line-height: 1.55;
+
+      .rail-kicker {
+        margin: 0 0 0.35rem;
+        color: var(--copper);
+        font-family: var(--mono);
+        font-size: 0.61rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
       }
-      ul.exp .role .org {
+
+      .rail-role {
+        margin: 0 0 0.5rem;
+        color: var(--forest);
+        font-family: var(--serif);
+        font-size: 1.22rem;
         font-weight: 600;
+        line-height: 1.28;
       }
-      ul.exp .role .degree {
+
+      .rail-affil,
+      .rail-location {
+        margin: 0;
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+        line-height: 1.5;
+      }
+
+      .rail-location {
         color: var(--muted);
+      }
+
+      .rail-section {
+        margin-top: 1.35rem;
+        padding-top: 1.1rem;
+        border-top: 1px solid var(--line);
+      }
+
+      .rail-label {
+        margin: 0;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 0.6rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .contact-list {
+        margin: 0.55rem 0 0;
+        padding: 0;
+        display: grid;
+        gap: 0.35rem;
+        list-style: none;
+      }
+
+      .contact-list a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+        text-decoration: none;
+      }
+
+      .contact-list a::before {
+        content: "";
+        flex: 0 0 auto;
+        width: 0.34rem;
+        height: 0.34rem;
+        border-radius: 50%;
+        background: var(--copper);
+      }
+
+      .contact-list a:hover {
+        color: var(--copper);
+        text-decoration: underline;
+      }
+
+      .rail-actions {
+        margin-top: 1.35rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        width: 100%;
+        padding: 0.68rem 0.85rem;
+        border: 1px solid var(--forest);
+        border-radius: 2px;
+        background: var(--forest);
+        color: var(--cream);
+        font-family: var(--mono);
+        font-size: 0.68rem;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+        text-transform: uppercase;
+      }
+
+      .btn:hover {
+        background: var(--forest-soft);
+        color: #ffffff;
+      }
+
+      .btn span {
+        font-size: 0.9rem;
+        line-height: 1;
+      }
+
+      /* ---------- Intro ---------- */
+      .intro {
+        padding: 0.2rem 0 2.7rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .eyebrow {
+        margin: 0 0 1rem;
+        color: var(--copper);
+        font-family: var(--mono);
+        font-size: 0.65rem;
+        letter-spacing: 0.17em;
+        line-height: 1.5;
+        text-transform: uppercase;
+      }
+
+      .intro h1 {
+        margin: 0 0 1.15rem;
+        color: var(--forest);
+        font-family: var(--serif);
+        font-size: clamp(2.7rem, 6vw, 4.7rem);
+        font-weight: 600;
+        letter-spacing: -0.035em;
+        line-height: 0.98;
+        text-wrap: balance;
+      }
+
+      .lede {
+        max-width: 44rem;
+        margin: 0;
+        color: var(--ink-soft);
+        font-family: var(--serif);
+        font-size: clamp(1.18rem, 2.4vw, 1.5rem);
+        line-height: 1.48;
+      }
+
+      .intro-meta {
+        margin-top: 1.4rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.28rem 0.62rem;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgba(251, 248, 241, 0.72);
+        color: var(--ink-soft);
+        font-family: var(--mono);
+        font-size: 0.65rem;
+        letter-spacing: 0.04em;
+      }
+
+      /* ---------- Sections ---------- */
+      .section {
+        padding-top: 3.35rem;
+        scroll-margin-top: 6rem;
+      }
+
+      .section-head {
+        display: flex;
+        align-items: flex-end;
+        gap: 0.9rem;
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.7rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .section-index {
+        padding-bottom: 0.22rem;
+        color: var(--copper);
+        font-family: var(--mono);
+        font-size: 0.64rem;
+        letter-spacing: 0.15em;
+      }
+
+      .section-head h2 {
+        margin: 0;
+        color: var(--forest);
+        font-family: var(--serif);
+        font-size: clamp(1.65rem, 3.4vw, 2.15rem);
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        line-height: 1.1;
+      }
+
+      .section-aside {
+        margin-left: auto;
+        padding-bottom: 0.28rem;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 0.6rem;
+        letter-spacing: 0.11em;
+        text-align: right;
+        text-transform: uppercase;
+      }
+
+      .subhead {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        margin: 2rem 0 0.15rem;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 0.64rem;
+        font-weight: 500;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+      }
+
+      .subhead::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+
+      /* ---------- Research ---------- */
+      .interest-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .interest-item {
+        display: grid;
+        grid-template-columns: 2.7rem minmax(0, 1fr);
+        gap: 1rem;
+        padding: 1.35rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .interest-item:first-child {
+        border-top: 1px solid var(--line);
+      }
+
+      .interest-num {
+        padding-top: 0.22rem;
+        color: var(--copper);
+        font-family: var(--mono);
+        font-size: 0.68rem;
+        letter-spacing: 0.08em;
+      }
+
+      .interest-item h3 {
+        margin: 0 0 0.28rem;
+        color: var(--forest);
+        font-size: 1rem;
+        font-weight: 650;
+        letter-spacing: -0.005em;
+        line-height: 1.4;
+      }
+
+      .interest-item p {
+        margin: 0;
+        color: var(--ink-soft);
+        font-size: 0.94rem;
+        line-height: 1.62;
+      }
+
+      /* ---------- Timeline ---------- */
+      .timeline {
+        position: relative;
+        margin: 0;
+        padding: 0 0 0 1.45rem;
+        list-style: none;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 0.26rem;
+        top: 0.5rem;
+        bottom: 0.4rem;
+        width: 1px;
+        background: var(--line-strong);
+      }
+
+      .timeline li {
+        position: relative;
+        padding: 0 0 1.6rem;
+      }
+
+      .timeline li:last-child {
+        padding-bottom: 0.15rem;
+      }
+
+      .timeline li::before {
+        content: "";
+        position: absolute;
+        left: -1.45rem;
+        top: 0.42rem;
+        width: 0.55rem;
+        height: 0.55rem;
+        border: 2px solid var(--copper);
+        border-radius: 50%;
+        background: var(--paper);
+        box-shadow: 0 0 0 4px var(--paper);
+      }
+
+      .period {
+        margin: 0 0 0.28rem;
+        color: var(--copper);
+        font-family: var(--mono);
+        font-size: 0.64rem;
+        letter-spacing: 0.1em;
+        line-height: 1.5;
+        text-transform: uppercase;
+      }
+
+      .timeline .org {
+        margin: 0;
+        color: var(--ink);
+        font-size: 1.02rem;
+        font-weight: 650;
+        line-height: 1.4;
+      }
+
+      .timeline .role {
+        margin: 0.12rem 0 0;
+        color: var(--ink-soft);
+        font-size: 0.93rem;
+        line-height: 1.55;
       }
 
       /* ---------- Publications ---------- */
-      .pub {
-        margin: 0 0 1.1rem;
-        padding-bottom: 0.9rem;
-        border-bottom: 1px solid #eef1f4;
-      }
-      .pub:last-child {
-        border-bottom: none;
-      }
-      .pub .title {
-        font-weight: 600;
-        margin: 0 0 0.15rem;
-      }
-      .pub .venue {
-        color: var(--muted);
-        font-size: 0.95rem;
-        margin: 0 0 0.15rem;
-      }
-      .pub .links-group {
-        font-size: 0.92rem;
-      }
-      .pub .links-group a {
-        color: var(--link);
-        text-decoration: none;
-      }
-      .pub .links-group a:hover {
-        text-decoration: underline;
-      }
-      .pub .links-group .sep {
-        margin: 0 0.35rem;
-        color: #b0b6bf;
+      .pub-list {
+        margin: 0;
+        padding: 0;
       }
 
-      /* ---------- Abstract ---------- */
-      .abstract {
-        display: none;
-        margin-top: 0.7rem;
-        padding: 0.8rem 1rem;
-        background-color: #f9f9e9;
-        border-left: 4px solid #d8d8b8;
-        font-size: 0.95rem;
-        color: var(--text);
+      .pub-item {
+        display: grid;
+        grid-template-columns: 4rem minmax(0, 1fr);
+        gap: 1.2rem;
+        padding: 1.35rem 0 1.55rem;
+        border-bottom: 1px solid var(--line);
       }
-      .abstract p {
+
+      .pub-year {
+        margin: 0;
+        padding-top: 0.22rem;
+        color: var(--copper);
+        font-family: var(--mono);
+        font-size: 0.7rem;
+        letter-spacing: 0.07em;
+      }
+
+      .pub-title {
+        margin: 0 0 0.35rem;
+        color: var(--ink);
+        font-family: var(--serif);
+        font-size: 1.14rem;
+        font-weight: 600;
+        letter-spacing: -0.005em;
+        line-height: 1.4;
+        text-wrap: pretty;
+      }
+
+      .pub-venue {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.89rem;
+        line-height: 1.55;
+      }
+
+      .pub-venue em {
+        color: var(--ink-soft);
+      }
+
+      .pub-actions {
+        margin-top: 0.7rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.42rem;
+      }
+
+      .action {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.25rem 0.58rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 2px;
+        background: var(--cream);
+        color: var(--forest);
+        font-family: var(--mono);
+        font-size: 0.63rem;
+        letter-spacing: 0.07em;
+        line-height: 1.5;
+        text-decoration: none;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      .action:hover {
+        border-color: var(--forest);
+        background: var(--forest);
+        color: var(--cream);
+      }
+
+      .action::after {
+        content: "\2197";
+        font-size: 0.72rem;
+        line-height: 1;
+      }
+
+      button.action::after {
+        content: none;
+      }
+
+      .abstract-panel {
+        margin-top: 0.85rem;
+        padding: 1rem 1.1rem;
+        border: 1px solid var(--line);
+        border-left: 3px solid var(--copper);
+        background: rgba(251, 248, 241, 0.92);
+        color: var(--ink-soft);
+        font-size: 0.92rem;
+        line-height: 1.66;
+      }
+
+      .abstract-panel p {
         margin: 0;
       }
 
+      /* ---------- Honors ---------- */
+      .honor-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .honor-list li {
+        display: grid;
+        grid-template-columns: 0.9rem minmax(0, 1fr);
+        gap: 0.85rem;
+        padding: 0.78rem 0;
+        border-bottom: 1px solid var(--line);
+        color: var(--ink-soft);
+        font-size: 0.94rem;
+        line-height: 1.55;
+      }
+
+      .honor-list li:first-child {
+        border-top: 1px solid var(--line);
+      }
+
+      .honor-marker {
+        position: relative;
+        top: 0.56rem;
+        display: block;
+        width: 0.45rem;
+        height: 0.45rem;
+        border: 1px solid var(--copper);
+        transform: rotate(45deg);
+      }
+
+      /* ---------- Skills ---------- */
+      .skill-list {
+        margin: 0;
+        padding: 0;
+      }
+
+      .skill-row {
+        display: grid;
+        grid-template-columns: 10.5rem minmax(0, 1fr);
+        gap: 1.2rem;
+        padding: 0.9rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .skill-row:first-child {
+        border-top: 1px solid var(--line);
+      }
+
+      .skill-row dt {
+        color: var(--forest);
+        font-size: 0.84rem;
+        font-weight: 650;
+        line-height: 1.55;
+      }
+
+      .skill-row dd {
+        margin: 0;
+        color: var(--ink-soft);
+        font-size: 0.92rem;
+        line-height: 1.6;
+      }
+
       /* ---------- Footer ---------- */
-      footer {
-        border-top: 1px solid var(--border);
-        margin-top: 2.5rem;
-        padding-top: 1.2rem;
-        text-align: center;
+      .site-footer {
+        margin-top: 4.5rem;
+        padding: 1.35rem 0 2.2rem;
+        border-top: 1px solid var(--line);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.8rem 1.5rem;
         color: var(--muted);
-        font-size: 0.9rem;
+        font-size: 0.8rem;
+      }
+
+      .site-footer p {
+        margin: 0;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem 0.8rem;
+      }
+
+      .footer-links a {
+        color: var(--ink-soft);
+        text-decoration: none;
+      }
+
+      .footer-links a:hover {
+        color: var(--copper);
+        text-decoration: underline;
       }
 
       /* ---------- Responsive ---------- */
-      @media (max-width: 700px) {
-        body {
-          font-size: 16px;
+      @media (max-width: 980px) {
+        .page {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 2.7rem;
+          padding-top: 2.4rem;
         }
-        .profile {
+
+        .profile-rail {
+          position: static;
+          display: grid;
+          grid-template-columns: 180px minmax(0, 1fr);
+          gap: 1.6rem;
+          align-items: start;
+          padding-bottom: 2rem;
+          border-bottom: 1px solid var(--line);
+        }
+
+        .portrait {
+          margin: 0;
+          box-shadow: 8px 8px 0 var(--paper-deep);
+        }
+
+        .rail-section {
+          margin-top: 1rem;
+          padding-top: 0.95rem;
+        }
+
+        .rail-actions {
+          margin-top: 1rem;
+          max-width: 18rem;
+        }
+
+        .contact-list {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.4rem 1.25rem;
+        }
+      }
+
+      @media (max-width: 940px) {
+        .nav-toggle {
+          display: inline-flex;
+        }
+
+        .site-nav {
+          position: absolute;
+          top: calc(100% + 0.45rem);
+          left: 0;
+          right: 0;
+          z-index: 120;
+          display: none;
+          margin: 0;
+          padding: 0.45rem;
           flex-direction: column;
-          align-items: flex-start;
-          gap: 1.2rem;
-          padding: 1.5rem;
+          align-items: stretch;
+          gap: 0;
+          border: 1px solid var(--line);
+          background: var(--cream);
+          box-shadow: 0 20px 44px rgba(22, 36, 30, 0.16);
         }
-        .profile img {
-          width: 160px;
-          height: 160px;
+
+        .site-nav.is-open {
+          display: flex;
         }
-        ul.exp > li {
-          grid-template-columns: 1fr;
-          gap: 0.15rem;
+
+        .site-nav a {
+          padding: 0.7rem 0.75rem;
+          border-bottom: 1px solid var(--line);
         }
-        ul.exp .time {
-          white-space: normal;
+
+        .site-nav a:last-child {
+          border-bottom: 0;
         }
-        nav .nav-inner {
-          padding: 0.6rem 1rem;
+
+        .site-nav a[aria-current="true"] {
+          border-bottom-color: var(--line);
+          background: rgba(23, 60, 49, 0.06);
+        }
+
+        .site-nav .nav-cv {
+          margin: 0.45rem 0 0;
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 680px) {
+        .header-inner,
+        .page {
+          width: calc(100% - 2rem);
+        }
+
+        .brand-role {
+          display: none;
+        }
+
+        .profile-rail {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 1.3rem;
+        }
+
+        .portrait {
+          max-width: 190px;
+        }
+
+        .contact-list {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .intro h1 {
+          font-size: clamp(2.45rem, 12vw, 3.4rem);
+        }
+
+        .section-head {
+          flex-wrap: wrap;
+          row-gap: 0.25rem;
+        }
+
+        .section-aside {
+          width: 100%;
+          margin-left: 0;
+          text-align: left;
+        }
+
+        .pub-item {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 0.25rem;
+        }
+
+        .pub-year {
+          padding-top: 0;
+        }
+
+        .interest-item {
+          grid-template-columns: 2.1rem minmax(0, 1fr);
+          gap: 0.65rem;
+        }
+
+        .skill-row {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 0.18rem;
+        }
+
+        .site-footer {
+          display: block;
+        }
+
+        .footer-links {
+          margin-top: 0.55rem;
+        }
+      }
+
+      @media (min-width: 981px) and (max-height: 780px) {
+        .profile-rail {
+          position: static;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
         }
       }
 
       /* ---------- Print ---------- */
       @media print {
-        nav {
-          display: none;
-        }
         body {
-          font-size: 12pt;
+          background: #ffffff;
+          font-size: 11pt;
         }
-        .profile {
-          border: none;
-          background: none;
-          padding: 0;
-        }
-        .abstract {
+
+        .skip-link,
+        .site-header,
+        .rail-actions,
+        .intro-meta,
+        .pub-actions,
+        .site-footer .footer-links {
           display: none !important;
         }
-        footer {
-          border-top: none;
+
+        .page {
+          display: block;
+          width: auto;
+          padding: 0;
+        }
+
+        .profile-rail {
+          position: static;
+          display: flex;
+          gap: 1.5rem;
+          align-items: flex-start;
+          padding-bottom: 1.2rem;
+          border-bottom: 1px solid #cccccc;
+        }
+
+        .portrait {
+          width: 110px;
+          margin: 0;
+          padding: 0.3rem;
+          box-shadow: none;
+        }
+
+        .portrait::after {
+          display: none;
+        }
+
+        .section {
+          padding-top: 1.5rem;
+          break-inside: avoid;
+        }
+
+        .abstract-panel {
+          display: none !important;
+        }
+
+        .intro h1 {
+          font-size: 28pt;
+        }
+
+        .lede {
+          font-size: 12pt;
+        }
+
+        a {
+          color: #000000;
+          text-decoration: none;
         }
       }
     </style>
 
-    <!-- Show abstract -->
-    <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        document.querySelectorAll(".abstract-btn").forEach((button) => {
-          button.addEventListener("click", () => {
-            const targetId = button.getAttribute("data-target");
-            const abstract = document.getElementById(targetId);
-            if (abstract.style.display === "none" || abstract.style.display === "") {
-              abstract.style.display = "block";
-            } else {
-              abstract.style.display = "none";
-            }
-          });
-        });
-      });
+    <noscript>
+      <style>
+        .abstract-btn {
+          display: none !important;
+        }
+
+        .abstract-panel[hidden] {
+          display: block !important;
+        }
+
+        @media (max-width: 940px) {
+          .header-inner {
+            flex-wrap: wrap;
+          }
+
+          .nav-toggle {
+            display: none !important;
+          }
+
+          .site-nav {
+            position: static;
+            display: flex !important;
+            flex: 1 0 100%;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 0.35rem 0.9rem;
+            margin: 0.35rem 0 0;
+            padding: 0 0 0.65rem;
+            border: 0;
+            background: transparent;
+            box-shadow: none;
+          }
+
+          .site-nav a {
+            padding: 0.25rem 0;
+            border-bottom: 0;
+          }
+
+          .site-nav .nav-cv {
+            margin: 0;
+            padding: 0.25rem 0.55rem;
+          }
+        }
+      </style>
+    </noscript>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nguyen Luong Gia Bao",
+        "jobTitle": "Undergraduate Researcher in Financial Technology",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Economics and Law, VNU-HCM"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ho Chi Minh City",
+          "addressCountry": "VN"
+        },
+        "email": "mailto:baonlg23414b@st.uel.edu.vn",
+        "url": "https://giabao3107.github.io/",
+        "sameAs": ["https://github.com/giabao3107", "https://www.linkedin.com/in/nlgb3107/"]
+      }
     </script>
   </head>
 
   <body>
-    <nav>
-      <div class="nav-inner">
-        <span class="nav-name">Nguyen Luong Gia Bao</span>
-        <div class="nav-links">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Nguyen Luong Gia Bao — top of page">
+          <span class="monogram" aria-hidden="true">GB</span>
+          <span class="brand-text">
+            <span class="brand-name">Nguyen Luong Gia Bao</span>
+            <span class="brand-role">Financial Technology · VNU-HCM</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span>Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
           <a href="#education">Education</a>
           <a href="#research">Research</a>
           <a href="#publications">Publications</a>
           <a href="#experience">Experience</a>
           <a href="#honors">Honors</a>
           <a href="#skills">Skills</a>
-        </div>
+          <a
+            class="nav-cv"
+            href="assets/Gia-Bao-Nguyen-CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            >CV</a
+          >
+        </nav>
       </div>
-    </nav>
+    </header>
 
-    <main>
-      <section class="profile">
-        <img src="assets/photo.jpg" alt="Nguyen Luong Gia Bao's Photo" />
-        <div>
-          <h1>Nguyen Luong Gia Bao</h1>
-          <p class="role-line">Undergraduate Researcher in Financial Technology</p>
-          <p class="affiliation">University of Economics and Law, VNU-HCM</p>
-          <p class="affiliation">Ho Chi Minh City, Vietnam</p>
-          <p class="contact">
-            <a href="mailto:baonlg23414b@st.uel.edu.vn">baonlg23414b@st.uel.edu.vn</a>
-            <span class="sep">|</span>
-            <a href="https://github.com/giabao3107" target="_blank">GitHub</a>
-            <span class="sep">|</span>
-            <a href="https://www.linkedin.com/in/nlgb3107/" target="_blank">LinkedIn</a>
-            <span class="sep">|</span>
-            <a href="assets/Gia-Bao-Nguyen-CV.pdf" target="_blank">CV</a>
-          </p>
-        </div>
-      </section>
+    <div class="page">
+      <aside class="profile-rail" aria-label="Profile and contact">
+        <figure class="portrait">
+          <img
+            src="assets/photo.jpg"
+            alt="Portrait of Nguyen Luong Gia Bao"
+            width="400"
+            height="400"
+            decoding="async"
+          />
+        </figure>
 
-      <section id="education">
-        <h2>Education</h2>
-        <ul class="exp">
-          <li>
-            <div class="time">2023 — 2027</div>
-            <div class="role">
-              <div class="org">University of Economics and Law, VNU-HCM</div>
-              <div class="degree">B.Sc. in Financial Technology</div>
-            </div>
-          </li>
-        </ul>
-      </section>
+        <div class="rail-body">
+          <p class="rail-kicker">Academic profile</p>
+          <p class="rail-role">Undergraduate Researcher in Financial Technology</p>
+          <p class="rail-affil">University of Economics and Law, VNU-HCM</p>
+          <p class="rail-location">Ho Chi Minh City, Vietnam</p>
 
-      <section id="research">
-        <h2>Research Interests</h2>
-        <ul>
-          <li>
-            <strong>Asset Pricing, Market Behavior &amp; Market Microstructure</strong>: empirical asset pricing,
-            causal inference, policy transmission, and high-frequency market analysis
-          </li>
-          <li>
-            <strong>Financial Engineering &amp; Applied AI</strong>: portfolio optimization, risk
-            management, deep learning, reinforcement learning, and graph neural networks
-          </li>
-          <li>
-            <strong>Algorithmic Game Theory &amp; Market Design</strong>: equilibrium computation in
-            continuous double auctions, mechanism design, and multi-agent learning with realistic
-            market frictions
-          </li>
-        </ul>
-      </section>
+          <div class="rail-section">
+            <p class="rail-label">Contact</p>
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:baonlg23414b@st.uel.edu.vn">baonlg23414b@st.uel.edu.vn</a>
+              </li>
+              <li>
+                <a href="https://github.com/giabao3107" target="_blank" rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/nlgb3107/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
 
-      <section id="publications">
-        <h2>Journals</h2>
-        <div class="pub">
-          <p class="title">
-            Impact of Margin Cuts on Stock Returns and Trading Value: Evidence from the Vietnamese
-            Stock Market (with Ha Quoc Hung, Vo Pham Anh Khoa and Ngo Phu Thanh)
-          </p>
-          <p class="venue">
-            <em>Journal of Economics and Finance</em>, 2025
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_margin">Abstract</a>
-              <span class="sep">|</span>
-              <a href="https://doi.org/10.1007/s12197-026-09773-x" target="_blank">DOI</a>]
-            </span>
-          </p>
-          <div id="abstract_margin" class="abstract">
-            <p>
-              Binding margin constraints can affect asset prices and trading activity, yet their
-              impact in retail-dominated emerging markets remains insufficiently understood. This
-              paper examines stock-level margin eligibility removals (margin cuts) on the Ho Chi
-              Minh Stock Exchange during 2020–2025. Using a matched difference-in-differences design
-              that pairs margin-cut stocks with observationally similar margin-eligible peers, the
-              analysis isolates the effect of security-level funding shocks on prices and trading
-              activity. The results show that margin cut announcements are followed by a sharp and
-              persistent decline in stock prices, with treated stocks underperforming matched
-              controls by approximately five percentage points over the subsequent 30 trading days
-              and exhibiting no evidence of mean reversion. By contrast, trading activity does not
-              contract after margin cuts and instead remains elevated over an extended horizon.
-            </p>
+          <div class="rail-actions">
+            <a
+              class="btn"
+              href="assets/Gia-Bao-Nguyen-CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Download CV</span>
+              <span aria-hidden="true">↓</span>
+            </a>
           </div>
         </div>
+      </aside>
 
-        <div class="pub">
-          <p class="title">
-            World Uncertainty and the Marginal Value of Cash: Suggestive Non-linear Evidence from
-            Six ASEAN Technology Markets (with Ngo Phu Thanh)
+      <main id="main" tabindex="-1">
+        <section class="intro" aria-labelledby="intro-title">
+          <p class="eyebrow">Financial technology · Asset pricing · Market design</p>
+          <h1 id="intro-title">Nguyen Luong Gia Bao</h1>
+          <p class="lede">
+            Undergraduate researcher in Financial Technology at the University of Economics and Law,
+            VNU-HCM. Research in asset pricing, market behavior, financial engineering, and market
+            design.
           </p>
-          <p class="venue">
-            <em>International Journal of Economics and Business Research</em>, 2026
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_cash">Abstract</a>
-              <span class="sep">|</span>
-              <a href="https://doi.org/10.1504/IJEBR.2026.156338" target="_blank">DOI</a>]
-            </span>
-          </p>
-          <div id="abstract_cash" class="abstract">
-            <p>
-              This paper examines how broad-based uncertainty shapes the value that equity investors
-              assign to corporate cash holdings. Using the World Uncertainty Index (WUI) and a panel
-              of listed technology firms across six ASEAN economies over 2000–2024, we embed a
-              quadratic WUI interaction into the Faulkender–Wang excess-return framework. The
-              estimates are consistent with an inverted-U pattern in direction: the marginal value
-              of cash rises with uncertainty at moderate levels and then falls at high uncertainty,
-              with an implied interior turning point within the observed WUI range.
-            </p>
+          <div class="intro-meta" aria-label="Research areas">
+            <span class="chip">Asset pricing</span>
+            <span class="chip">Market microstructure</span>
+            <span class="chip">Applied AI</span>
+            <span class="chip">Market design</span>
           </div>
-        </div>
+        </section>
 
-        <div class="pub">
-          <p class="title">
-            State-Dependent Graph Portfolio Optimization using Selective State Space Models and
-            Regime-Adaptive Graph Learning (with Ngo Phu Thanh)
-          </p>
-          <p class="venue">
-            <em>International Journal of Computational Economics and Econometrics</em>, accepted,
-            2026
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_graph_journal">Abstract</a>]
-            </span>
-          </p>
-          <div id="abstract_graph_journal" class="abstract">
-            <p>
-              Deep reinforcement learning portfolio systems on emerging markets are constrained by
-              short-context temporal encoders that miss medium-term predictive signals and by
-              correlation-based dependence estimates that lag behind regime shifts. This paper
-              proposes the State-Dependent Graph Portfolio, a framework integrating a selective
-              state space encoder with end-to-end learned, state-conditioned graph construction for
-              reinforcement learning-based allocation. Through input-adaptive gating, the encoder
-              achieves linear-time sequence modeling over 120-day lookback windows, capturing
-              long-range dependencies.
-            </p>
+        <section class="section" id="education" aria-labelledby="education-title">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">01</span>
+            <h2 id="education-title">Education</h2>
+            <span class="section-aside">2023 — 2027</span>
           </div>
-        </div>
-      </section>
 
-      <section>
-        <h2>Conferences</h2>
-        <div class="pub">
-          <p class="title">
-            Market-Relative Temporal Representations for Cross-Sectional Equity Ranking
-          </p>
-          <p class="venue">
-            <em>The 10th Vietnam International Conference in Finance (VICIF 2026)</em>
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_marketrel">Abstract</a>]
-            </span>
-          </p>
-          <div id="abstract_marketrel" class="abstract">
-            <p>
-              Cross-sectional equity selection depends on the relative ordering of securities, yet
-              most ranking systems treat the representation of each security as fixed before ranking
-              begins. This paper develops a framework in which recent market histories are
-              represented according to their relevance within the contemporaneous investment
-              universe. A causal sequence encoder preserves the ordering of each stock's trajectory,
-              a cross-sectional transformation expresses the resulting state relative to other
-              available stocks, and listwise supervision aligns the representation with future
-              relative performance.
-            </p>
+          <ol class="timeline">
+            <li>
+              <p class="period">2023 — 2027</p>
+              <p class="org">University of Economics and Law, VNU-HCM</p>
+              <p class="role">B.Sc. in Financial Technology</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="research" aria-labelledby="research-title">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">02</span>
+            <h2 id="research-title">Research Interests</h2>
+            <span class="section-aside">Three streams</span>
           </div>
-        </div>
 
-        <div class="pub">
-          <p class="title">
-            World Uncertainty and the Marginal Value of Cash: Suggestive Non-linear Evidence from
-            Six ASEAN Technology Markets
-          </p>
-          <p class="venue">
-            <em>7th Vietnam Economist Annual Meeting (VEAM 2026)</em>
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_cash_veam">Abstract</a>]
-            </span>
-          </p>
-          <div id="abstract_cash_veam" class="abstract">
-            <p>
-              This paper examines how broad-based uncertainty shapes the value that equity investors
-              assign to corporate cash holdings. Using the World Uncertainty Index (WUI) and a panel
-              of listed technology firms across six ASEAN economies over 2000–2024, we embed a
-              quadratic WUI interaction into the Faulkender–Wang excess-return framework. The
-              estimates are consistent with an inverted-U pattern in direction: the marginal value
-              of cash rises with uncertainty at moderate levels and then falls at high uncertainty,
-              with an implied interior turning point within the observed WUI range.
-            </p>
-          </div>
-        </div>
-
-        <div class="pub">
-          <p class="title">
-            State-Dependent Graph Portfolio Optimization using Selective State Space Models and
-            Regime-Adaptive Graph Learning
-          </p>
-          <p class="venue">
-            <em>Conference on Optimization, Modeling, Simulation, and Analytics (COMOSA 2026)</em>
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_graph">Abstract</a>]
-            </span>
-          </p>
-          <div id="abstract_graph" class="abstract">
-            <p>
-              Deep reinforcement learning portfolio systems on emerging markets are constrained by
-              short-context temporal encoders that miss medium-term predictive signals and by
-              correlation-based dependence estimates that lag behind regime shifts. This paper
-              proposes the State-Dependent Graph Portfolio, a framework integrating a selective
-              state space encoder with end-to-end learned, state-conditioned graph construction for
-              reinforcement learning-based allocation. Through input-adaptive gating, the encoder
-              achieves linear-time sequence modeling over 120-day lookback windows, capturing
-              long-range dependencies.
-            </p>
-          </div>
-        </div>
-
-        <div class="pub">
-          <p class="title">
-            Financial Characteristics and Sector Context in Classifying Financial Report Fraud:
-            Evidence from Vietnam
-          </p>
-          <p class="venue">
-            <em>The 2nd Global Conference on Sustainability in Economics, Business and Law</em>,
-            2025
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_fraud">Abstract</a>]
-            </span>
-          </p>
-          <div id="abstract_fraud" class="abstract">
-            <p>
-              This study examines where the predictive signal truly resides for classifying
-              financial report fraud in an under-examined emerging market. Using Vietnamese
-              non-financial firms listed on the Ho Chi Minh and Hanoi stock exchanges, we assemble a
-              firm-year panel from 2012 to 2023 with 2,747 observations sourced from Refinitiv. The
-              research objective is to quantify the incremental predictive value of firm-level
-              financial characteristics relative to sector and market context. Tree-based ensembles
-              deliver the strongest discrimination by accuracy, precision, recall, F1, and the area
-              under the ROC curve, with random forest and extreme gradient boosting leading the
-              comparisons.
-            </p>
-          </div>
-        </div>
-
-        <div class="pub">
-          <p class="title">
-            Causality Analysis of Economic Policy Uncertainty and Volatility in Clean Energy Stock
-            Indexes
-          </p>
-          <p class="venue">
-            <em>University of Economics and Law Student Research Award</em>, 2025
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_causality">Abstract</a>]
-            </span>
-          </p>
-          <div id="abstract_causality" class="abstract">
-            <p>
-              This study investigates the causal relationship between economic policy uncertainty
-              (EPU) and the returns of clean energy stock indexes, focusing on the NASDAQ Clean Edge
-              Green Energy Index (CELS), the iShares Global Clean Energy ETF (ICLN), and the MSCI
-              Global Alternative Energy Index (MSCI). Using daily data from January 2015 to January
-              2025 and applying both Granger causality and VECM methodologies, the analysis explores
-              both short-run and long-run dynamics between U.S. and global EPU indexes and clean
-              energy stock returns. Granger causality results reveal strong short-run unidirectional
-              causality from U.S. EPU to all three clean energy indexes.
-            </p>
-          </div>
-        </div>
-
-        <div class="pub">
-          <p class="title">
-            A Multi-Layer Machine Learning and Reinforcement Learning Framework for Portfolio
-            Optimization in VN-100
-          </p>
-          <p class="venue">
-            <em>University of Economics and Law Student Research Award</em>, 2025
-            <span class="links-group">
-              [<a class="abstract-btn" data-target="abstract_multilayer">Abstract</a>]
-            </span>
-          </p>
-          <div id="abstract_multilayer" class="abstract">
-            <p>
-              This study proposes a structured multi-layer machine learning–reinforcement learning
-              framework for portfolio optimization in the VN100 equity market, addressing
-              non-stationarity and market frictions characteristic of emerging markets. The
-              framework integrates gradient boosted decision trees for alpha signal generation,
-              Proximal Policy Optimization for dynamic expert weighting, and rule-based risk
-              constraints for portfolio construction. Using daily equity data from 2018 to 2024,
-              out-of-sample evaluation shows that the framework produces statistically
-              distinguishable cross-sectional rankings, with momentum and mean-reversion signals
-              exhibiting stronger predictive performance than low-volatility and low-beta features.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="experience">
-        <h2>Research Experience</h2>
-        <ul class="exp">
-          <li>
-            <div class="time">Aug 2026 — present</div>
-            <div class="role">
-              <div class="org">51Labs (research hub of Miquant)</div>
-              <div class="degree">Researcher</div>
-            </div>
-          </li>
-          <li>
-            <div class="time">Jan — Jun 2027</div>
-            <div class="role">
-              <div class="org">National Yang Ming Chiao Tung University</div>
-              <div class="degree">
-                Research Intern (accepted), Economics and Computing Laboratory
+          <ol class="interest-list">
+            <li class="interest-item">
+              <span class="interest-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Asset Pricing, Market Behavior &amp; Market Microstructure</h3>
+                <p>
+                  Empirical asset pricing, causal inference, policy transmission, and high-frequency
+                  market analysis
+                </p>
               </div>
-            </div>
-          </li>
-        </ul>
+            </li>
+            <li class="interest-item">
+              <span class="interest-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Financial Engineering &amp; Applied AI</h3>
+                <p>
+                  Portfolio optimization, risk management, deep learning, reinforcement learning,
+                  and graph neural networks
+                </p>
+              </div>
+            </li>
+            <li class="interest-item">
+              <span class="interest-num" aria-hidden="true">03</span>
+              <div>
+                <h3>Algorithmic Game Theory &amp; Market Design</h3>
+                <p>
+                  Equilibrium computation in continuous double auctions, mechanism design, and
+                  multi-agent learning with realistic market frictions
+                </p>
+              </div>
+            </li>
+          </ol>
+        </section>
 
-        <h2>Industry Experience</h2>
-        <ul class="exp">
-          <li>
-            <div class="time">Oct 2025 — present</div>
-            <div class="role">
-              <div class="org">Miquant</div>
-              <div class="degree">Quantitative Research Analyst</div>
-            </div>
-          </li>
-          <li>
-            <div class="time">Aug — Oct 2025</div>
-            <div class="role">
-              <div class="org">Lumination</div>
-              <div class="degree">Data Analyst</div>
-            </div>
-          </li>
-          <li>
-            <div class="time">Feb — May 2025</div>
-            <div class="role">
-              <div class="org">Vikki Digital Bank</div>
-              <div class="degree">Risk Consultant</div>
-            </div>
-          </li>
-        </ul>
-      </section>
+        <section class="section" id="publications" aria-labelledby="publications-title">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">03</span>
+            <h2 id="publications-title">Publications</h2>
+            <span class="section-aside">Journals &amp; conferences</span>
+          </div>
 
-      <section id="honors">
-        <h2>Honors</h2>
-        <ul>
-          <li>Honorable Mention in Scientific Research, University of Economics and Law, 2026</li>
-          <li>Gold Level, WorldQuant BRAIN, 2025</li>
-          <li>Top 10, Data Science Competition, 2025</li>
-          <li>
-            Student of 5 Merits, Faculty of Finance and Banking, University of Economics and Law,
-            2024
-          </li>
-          <li>Top 12, Business Intelligence Competition Season 8, 2024</li>
-          <li>Top 9, SAP ERPSIM Student Competition, 2024</li>
-        </ul>
-      </section>
+          <h3 class="subhead" id="journals">Journals</h3>
 
-      <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-          <li><strong>Programming:</strong> Python, R, SQL, MATLAB, LaTeX</li>
-          <li>
-            <strong>Machine Learning &amp; AI:</strong> Deep Learning, Time Series Modeling,
-            Reinforcement Learning, Natural Language Processing
-          </li>
-          <li>
-            <strong>Quantitative Finance:</strong> Portfolio Optimization, Risk Modeling, Market
-            Microstructure, Financial Modeling
-          </li>
-          <li>
-            <strong>Tools:</strong> PyTorch, TensorFlow, Pandas, NumPy, Jupyter Notebook, Git, VBA,
-            Bloomberg Terminal
-          </li>
-          <li><strong>Languages:</strong> Vietnamese (native), English</li>
-        </ul>
-      </section>
+          <div class="pub-list">
+            <article class="pub-item" aria-labelledby="pub-j1-title">
+              <p class="pub-year">2025</p>
+              <div>
+                <h4 class="pub-title" id="pub-j1-title">
+                  Impact of Margin Cuts on Stock Returns and Trading Value: Evidence from the
+                  Vietnamese Stock Market (with Ha Quoc Hung, Vo Pham Anh Khoa and Ngo Phu Thanh)
+                </h4>
+                <p class="pub-venue"><em>Journal of Economics and Finance</em>, 2025</p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_margin"
+                  >
+                    Abstract
+                  </button>
+                  <a
+                    class="action"
+                    href="https://doi.org/10.1007/s12197-026-09773-x"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >DOI</a
+                  >
+                </div>
+                <div id="abstract_margin" class="abstract-panel" hidden>
+                  <p>
+                    Binding margin constraints can affect asset prices and trading activity, yet
+                    their impact in retail-dominated emerging markets remains insufficiently
+                    understood. This paper examines stock-level margin eligibility removals (margin
+                    cuts) on the Ho Chi Minh Stock Exchange during 2020–2025. Using a matched
+                    difference-in-differences design that pairs margin-cut stocks with
+                    observationally similar margin-eligible peers, the analysis isolates the effect
+                    of security-level funding shocks on prices and trading activity. The results
+                    show that margin cut announcements are followed by a sharp and persistent
+                    decline in stock prices, with treated stocks underperforming matched controls by
+                    approximately five percentage points over the subsequent 30 trading days and
+                    exhibiting no evidence of mean reversion. By contrast, trading activity does not
+                    contract after margin cuts and instead remains elevated over an extended
+                    horizon.
+                  </p>
+                </div>
+              </div>
+            </article>
 
-      <footer>© 2026 Nguyen Luong Gia Bao.&nbsp; Last Updated: September 2026</footer>
-    </main>
+            <article class="pub-item" aria-labelledby="pub-j2-title">
+              <p class="pub-year">2026</p>
+              <div>
+                <h4 class="pub-title" id="pub-j2-title">
+                  World Uncertainty and the Marginal Value of Cash: Suggestive Non-linear Evidence
+                  from Six ASEAN Technology Markets (with Ngo Phu Thanh)
+                </h4>
+                <p class="pub-venue">
+                  <em>International Journal of Economics and Business Research</em>, 2026
+                </p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_cash"
+                  >
+                    Abstract
+                  </button>
+                  <a
+                    class="action"
+                    href="https://doi.org/10.1504/IJEBR.2026.156338"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >DOI</a
+                  >
+                </div>
+                <div id="abstract_cash" class="abstract-panel" hidden>
+                  <p>
+                    This paper examines how broad-based uncertainty shapes the value that equity
+                    investors assign to corporate cash holdings. Using the World Uncertainty Index
+                    (WUI) and a panel of listed technology firms across six ASEAN economies over
+                    2000–2024, we embed a quadratic WUI interaction into the Faulkender–Wang
+                    excess-return framework. The estimates are consistent with an inverted-U pattern
+                    in direction: the marginal value of cash rises with uncertainty at moderate
+                    levels and then falls at high uncertainty, with an implied interior turning
+                    point within the observed WUI range.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item" aria-labelledby="pub-j3-title">
+              <p class="pub-year">2026</p>
+              <div>
+                <h4 class="pub-title" id="pub-j3-title">
+                  State-Dependent Graph Portfolio Optimization using Selective State Space Models
+                  and Regime-Adaptive Graph Learning (with Ngo Phu Thanh)
+                </h4>
+                <p class="pub-venue">
+                  <em>International Journal of Computational Economics and Econometrics</em>,
+                  accepted, 2026
+                </p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_graph_journal"
+                  >
+                    Abstract
+                  </button>
+                </div>
+                <div id="abstract_graph_journal" class="abstract-panel" hidden>
+                  <p>
+                    Deep reinforcement learning portfolio systems on emerging markets are
+                    constrained by short-context temporal encoders that miss medium-term predictive
+                    signals and by correlation-based dependence estimates that lag behind regime
+                    shifts. This paper proposes the State-Dependent Graph Portfolio, a framework
+                    integrating a selective state space encoder with end-to-end learned,
+                    state-conditioned graph construction for reinforcement learning-based
+                    allocation. Through input-adaptive gating, the encoder achieves linear-time
+                    sequence modeling over 120-day lookback windows, capturing long-range
+                    dependencies.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="subhead" id="conferences">Conferences</h3>
+
+          <div class="pub-list">
+            <article class="pub-item" aria-labelledby="pub-c1-title">
+              <p class="pub-year">2026</p>
+              <div>
+                <h4 class="pub-title" id="pub-c1-title">
+                  Market-Relative Temporal Representations for Cross-Sectional Equity Ranking
+                </h4>
+                <p class="pub-venue">
+                  <em>The 10th Vietnam International Conference in Finance (VICIF 2026)</em>
+                </p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_marketrel"
+                  >
+                    Abstract
+                  </button>
+                </div>
+                <div id="abstract_marketrel" class="abstract-panel" hidden>
+                  <p>
+                    Cross-sectional equity selection depends on the relative ordering of securities,
+                    yet most ranking systems treat the representation of each security as fixed
+                    before ranking begins. This paper develops a framework in which recent market
+                    histories are represented according to their relevance within the
+                    contemporaneous investment universe. A causal sequence encoder preserves the
+                    ordering of each stock's trajectory, a cross-sectional transformation expresses
+                    the resulting state relative to other available stocks, and listwise supervision
+                    aligns the representation with future relative performance.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item" aria-labelledby="pub-c2-title">
+              <p class="pub-year">2026</p>
+              <div>
+                <h4 class="pub-title" id="pub-c2-title">
+                  World Uncertainty and the Marginal Value of Cash: Suggestive Non-linear Evidence
+                  from Six ASEAN Technology Markets
+                </h4>
+                <p class="pub-venue"><em>7th Vietnam Economist Annual Meeting (VEAM 2026)</em></p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_cash_veam"
+                  >
+                    Abstract
+                  </button>
+                </div>
+                <div id="abstract_cash_veam" class="abstract-panel" hidden>
+                  <p>
+                    This paper examines how broad-based uncertainty shapes the value that equity
+                    investors assign to corporate cash holdings. Using the World Uncertainty Index
+                    (WUI) and a panel of listed technology firms across six ASEAN economies over
+                    2000–2024, we embed a quadratic WUI interaction into the Faulkender–Wang
+                    excess-return framework. The estimates are consistent with an inverted-U pattern
+                    in direction: the marginal value of cash rises with uncertainty at moderate
+                    levels and then falls at high uncertainty, with an implied interior turning
+                    point within the observed WUI range.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item" aria-labelledby="pub-c3-title">
+              <p class="pub-year">2026</p>
+              <div>
+                <h4 class="pub-title" id="pub-c3-title">
+                  State-Dependent Graph Portfolio Optimization using Selective State Space Models
+                  and Regime-Adaptive Graph Learning
+                </h4>
+                <p class="pub-venue">
+                  <em
+                    >Conference on Optimization, Modeling, Simulation, and Analytics (COMOSA
+                    2026)</em
+                  >
+                </p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_graph"
+                  >
+                    Abstract
+                  </button>
+                </div>
+                <div id="abstract_graph" class="abstract-panel" hidden>
+                  <p>
+                    Deep reinforcement learning portfolio systems on emerging markets are
+                    constrained by short-context temporal encoders that miss medium-term predictive
+                    signals and by correlation-based dependence estimates that lag behind regime
+                    shifts. This paper proposes the State-Dependent Graph Portfolio, a framework
+                    integrating a selective state space encoder with end-to-end learned,
+                    state-conditioned graph construction for reinforcement learning-based
+                    allocation. Through input-adaptive gating, the encoder achieves linear-time
+                    sequence modeling over 120-day lookback windows, capturing long-range
+                    dependencies.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item" aria-labelledby="pub-c4-title">
+              <p class="pub-year">2025</p>
+              <div>
+                <h4 class="pub-title" id="pub-c4-title">
+                  Financial Characteristics and Sector Context in Classifying Financial Report
+                  Fraud: Evidence from Vietnam
+                </h4>
+                <p class="pub-venue">
+                  <em>The 2nd Global Conference on Sustainability in Economics, Business and Law</em
+                  >, 2025
+                </p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_fraud"
+                  >
+                    Abstract
+                  </button>
+                </div>
+                <div id="abstract_fraud" class="abstract-panel" hidden>
+                  <p>
+                    This study examines where the predictive signal truly resides for classifying
+                    financial report fraud in an under-examined emerging market. Using Vietnamese
+                    non-financial firms listed on the Ho Chi Minh and Hanoi stock exchanges, we
+                    assemble a firm-year panel from 2012 to 2023 with 2,747 observations sourced
+                    from Refinitiv. The research objective is to quantify the incremental predictive
+                    value of firm-level financial characteristics relative to sector and market
+                    context. Tree-based ensembles deliver the strongest discrimination by accuracy,
+                    precision, recall, F1, and the area under the ROC curve, with random forest and
+                    extreme gradient boosting leading the comparisons.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item" aria-labelledby="pub-c5-title">
+              <p class="pub-year">2025</p>
+              <div>
+                <h4 class="pub-title" id="pub-c5-title">
+                  Causality Analysis of Economic Policy Uncertainty and Volatility in Clean Energy
+                  Stock Indexes
+                </h4>
+                <p class="pub-venue">
+                  <em>University of Economics and Law Student Research Award</em>, 2025
+                </p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_causality"
+                  >
+                    Abstract
+                  </button>
+                </div>
+                <div id="abstract_causality" class="abstract-panel" hidden>
+                  <p>
+                    This study investigates the causal relationship between economic policy
+                    uncertainty (EPU) and the returns of clean energy stock indexes, focusing on the
+                    NASDAQ Clean Edge Green Energy Index (CELS), the iShares Global Clean Energy ETF
+                    (ICLN), and the MSCI Global Alternative Energy Index (MSCI). Using daily data
+                    from January 2015 to January 2025 and applying both Granger causality and VECM
+                    methodologies, the analysis explores both short-run and long-run dynamics
+                    between U.S. and global EPU indexes and clean energy stock returns. Granger
+                    causality results reveal strong short-run unidirectional causality from U.S. EPU
+                    to all three clean energy indexes.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item" aria-labelledby="pub-c6-title">
+              <p class="pub-year">2025</p>
+              <div>
+                <h4 class="pub-title" id="pub-c6-title">
+                  A Multi-Layer Machine Learning and Reinforcement Learning Framework for Portfolio
+                  Optimization in VN-100
+                </h4>
+                <p class="pub-venue">
+                  <em>University of Economics and Law Student Research Award</em>, 2025
+                </p>
+                <div class="pub-actions">
+                  <button
+                    class="action abstract-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="abstract_multilayer"
+                  >
+                    Abstract
+                  </button>
+                </div>
+                <div id="abstract_multilayer" class="abstract-panel" hidden>
+                  <p>
+                    This study proposes a structured multi-layer machine learning–reinforcement
+                    learning framework for portfolio optimization in the VN100 equity market,
+                    addressing non-stationarity and market frictions characteristic of emerging
+                    markets. The framework integrates gradient boosted decision trees for alpha
+                    signal generation, Proximal Policy Optimization for dynamic expert weighting,
+                    and rule-based risk constraints for portfolio construction. Using daily equity
+                    data from 2018 to 2024, out-of-sample evaluation shows that the framework
+                    produces statistically distinguishable cross-sectional rankings, with momentum
+                    and mean-reversion signals exhibiting stronger predictive performance than
+                    low-volatility and low-beta features.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="experience" aria-labelledby="experience-title">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">04</span>
+            <h2 id="experience-title">Experience</h2>
+            <span class="section-aside">Research &amp; industry</span>
+          </div>
+
+          <h3 class="subhead" id="research-experience">Research Experience</h3>
+          <ol class="timeline">
+            <li>
+              <p class="period">Aug 2026 — present</p>
+              <p class="org">51Labs (research hub of Miquant)</p>
+              <p class="role">Researcher</p>
+            </li>
+            <li>
+              <p class="period">Jan — Jun 2027</p>
+              <p class="org">National Yang Ming Chiao Tung University</p>
+              <p class="role">Research Intern (accepted), Economics and Computing Laboratory</p>
+            </li>
+          </ol>
+
+          <h3 class="subhead" id="industry-experience">Industry Experience</h3>
+          <ol class="timeline">
+            <li>
+              <p class="period">Oct 2025 — present</p>
+              <p class="org">Miquant</p>
+              <p class="role">Quantitative Research Analyst</p>
+            </li>
+            <li>
+              <p class="period">Aug — Oct 2025</p>
+              <p class="org">Lumination</p>
+              <p class="role">Data Analyst</p>
+            </li>
+            <li>
+              <p class="period">Feb — May 2025</p>
+              <p class="org">Vikki Digital Bank</p>
+              <p class="role">Risk Consultant</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="honors" aria-labelledby="honors-title">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">05</span>
+            <h2 id="honors-title">Honors</h2>
+            <span class="section-aside">Selected recognition</span>
+          </div>
+
+          <ul class="honor-list">
+            <li>
+              <span class="honor-marker" aria-hidden="true"></span>
+              <span
+                >Honorable Mention in Scientific Research, University of Economics and Law,
+                2026</span
+              >
+            </li>
+            <li>
+              <span class="honor-marker" aria-hidden="true"></span>
+              <span>Gold Level, WorldQuant BRAIN, 2025</span>
+            </li>
+            <li>
+              <span class="honor-marker" aria-hidden="true"></span>
+              <span>Top 10, Data Science Competition, 2025</span>
+            </li>
+            <li>
+              <span class="honor-marker" aria-hidden="true"></span>
+              <span>
+                Student of 5 Merits, Faculty of Finance and Banking, University of Economics and
+                Law, 2024
+              </span>
+            </li>
+            <li>
+              <span class="honor-marker" aria-hidden="true"></span>
+              <span>Top 12, Business Intelligence Competition Season 8, 2024</span>
+            </li>
+            <li>
+              <span class="honor-marker" aria-hidden="true"></span>
+              <span>Top 9, SAP ERPSIM Student Competition, 2024</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">06</span>
+            <h2 id="skills-title">Skills</h2>
+            <span class="section-aside">Methods &amp; tools</span>
+          </div>
+
+          <dl class="skill-list">
+            <div class="skill-row">
+              <dt>Programming</dt>
+              <dd>Python, R, SQL, MATLAB, LaTeX</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Machine Learning &amp; AI</dt>
+              <dd>
+                Deep Learning, Time Series Modeling, Reinforcement Learning, Natural Language
+                Processing
+              </dd>
+            </div>
+            <div class="skill-row">
+              <dt>Quantitative Finance</dt>
+              <dd>
+                Portfolio Optimization, Risk Modeling, Market Microstructure, Financial Modeling
+              </dd>
+            </div>
+            <div class="skill-row">
+              <dt>Tools</dt>
+              <dd>
+                PyTorch, TensorFlow, Pandas, NumPy, Jupyter Notebook, Git, VBA, Bloomberg Terminal
+              </dd>
+            </div>
+            <div class="skill-row">
+              <dt>Languages</dt>
+              <dd>Vietnamese (native), English</dd>
+            </div>
+          </dl>
+        </section>
+
+        <footer class="site-footer">
+          <p>© 2026 Nguyen Luong Gia Bao.&nbsp; Last Updated: September 2026</p>
+          <p class="footer-links">
+            <a href="mailto:baonlg23414b@st.uel.edu.vn">Email</a>
+            <a href="https://github.com/giabao3107" target="_blank" rel="noopener noreferrer"
+              >GitHub</a
+            >
+            <a
+              href="https://www.linkedin.com/in/nlgb3107/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+            <a href="#top">Back to top ↑</a>
+          </p>
+        </footer>
+      </main>
+    </div>
+
+    <script>
+      (() => {
+        const header = document.querySelector(".site-header");
+        const toggle = document.querySelector(".nav-toggle");
+        const nav = document.getElementById("site-nav");
+
+        const closeNav = (restoreFocus = false) => {
+          if (!toggle || !nav) return;
+          toggle.setAttribute("aria-expanded", "false");
+          toggle.setAttribute("aria-label", "Open navigation menu");
+          nav.classList.remove("is-open");
+          if (restoreFocus) toggle.focus();
+        };
+
+        if (toggle && nav) {
+          toggle.addEventListener("click", () => {
+            const isOpen = toggle.getAttribute("aria-expanded") === "true";
+            toggle.setAttribute("aria-expanded", String(!isOpen));
+            toggle.setAttribute(
+              "aria-label",
+              isOpen ? "Open navigation menu" : "Close navigation menu",
+            );
+            nav.classList.toggle("is-open", !isOpen);
+          });
+
+          nav.addEventListener("click", (event) => {
+            if (event.target.closest("a")) closeNav();
+          });
+
+          document.addEventListener("keydown", (event) => {
+            if (event.key !== "Escape" || !nav.classList.contains("is-open")) return;
+            event.preventDefault();
+            closeNav(true);
+          });
+
+          document.addEventListener("click", (event) => {
+            if (!nav.classList.contains("is-open")) return;
+            if (nav.contains(event.target) || toggle.contains(event.target)) return;
+            closeNav();
+          });
+        }
+
+        document.querySelectorAll(".abstract-btn").forEach((button) => {
+          const panel = document.getElementById(button.getAttribute("aria-controls"));
+          if (!panel) return;
+
+          button.addEventListener("click", () => {
+            const isOpen = button.getAttribute("aria-expanded") === "true";
+            button.setAttribute("aria-expanded", String(!isOpen));
+            button.textContent = isOpen ? "Abstract" : "Hide abstract";
+            panel.hidden = isOpen;
+          });
+        });
+
+        const links = Array.from(document.querySelectorAll('#site-nav a[href^="#"]'));
+        const sectionLinks = links
+          .map((link) => ({
+            link,
+            section: document.querySelector(link.getAttribute("href")),
+          }))
+          .filter((entry) => entry.section);
+
+        const setActiveSection = () => {
+          if (!sectionLinks.length) return;
+
+          const marker = window.scrollY + Math.min(window.innerHeight * 0.35, 340);
+          let active = null;
+
+          sectionLinks.forEach((entry) => {
+            const top = entry.section.getBoundingClientRect().top + window.scrollY;
+            if (top <= marker) active = entry.link;
+          });
+
+          const atBottom =
+            window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+          if (atBottom) active = sectionLinks[sectionLinks.length - 1].link;
+
+          links.forEach((link) => link.removeAttribute("aria-current"));
+          if (active) active.setAttribute("aria-current", "true");
+        };
+
+        let activeTick = false;
+        const requestActiveSync = () => {
+          if (activeTick) return;
+          activeTick = true;
+          window.requestAnimationFrame(() => {
+            setActiveSection();
+            activeTick = false;
+          });
+        };
+
+        setActiveSection();
+        window.addEventListener("scroll", requestActiveSync, { passive: true });
+        window.addEventListener("resize", requestActiveSync);
+
+        if (header) {
+          const syncHeader = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+          syncHeader();
+          window.addEventListener("scroll", syncHeader, { passive: true });
+        }
+      })();
+    </script>
   </body>
 </html>

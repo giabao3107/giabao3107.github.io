@@ -9,7 +9,7 @@
       content="Nguyen Luong Gia Bao — Undergraduate researcher in Financial Technology at University of Economics and Law, VNU-HCM. Research in asset pricing, market behavior, financial engineering, and market design."
     />
     <meta name="author" content="Nguyen Luong Gia Bao" />
-    <meta name="theme-color" content="#173c31" />
+    <meta name="theme-color" content="#2f5d7c" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="canonical" href="https://giabao3107.github.io/" />
     <meta property="og:type" content="profile" />
@@ -24,25 +24,20 @@
 
     <style>
       :root {
-        --paper: #f6f1e6;
-        --paper-deep: #eee4d2;
-        --cream: #fbf8f1;
-        --ink: #16241e;
-        --ink-soft: #39473f;
-        --muted: #5f6a62;
-        --line: #d9cfbc;
-        --line-strong: #b8a98e;
-        --forest: #173c31;
-        --forest-soft: #245446;
-        --copper: #9a4b20;
-        --copper-soft: #efdfcf;
-        --max: 1160px;
+        --bg: #fbfbf8;
+        --surface: #ffffff;
+        --ink: #1f2328;
+        --ink-soft: #3f464c;
+        --muted: #5c646d;
+        --line: #dedbd4;
+        --line-strong: #c9c5bb;
+        --accent: #2f5d7c;
+        --accent-dark: #224961;
+        --max: 1040px;
         --serif:
-          "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia,
-          "Times New Roman", serif;
+          "Charter", "Bitstream Charter", "Sitka Text", Cambria, Georgia, "Times New Roman", serif;
         --sans:
           ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
       }
 
       * {
@@ -51,46 +46,37 @@
 
       html {
         scroll-behavior: smooth;
-        scroll-padding-top: 6rem;
+        scroll-padding-top: 4.5rem;
       }
 
       body {
         margin: 0;
         color: var(--ink);
-        background-color: var(--paper);
-        background-image:
-          radial-gradient(55rem 38rem at 88% -8%, rgba(154, 75, 32, 0.1), transparent 62%),
-          radial-gradient(48rem 36rem at -12% 12%, rgba(23, 60, 49, 0.08), transparent 58%),
-          linear-gradient(rgba(23, 60, 49, 0.028) 1px, transparent 1px);
-        background-size:
-          auto,
-          auto,
-          100% 30px;
-        background-attachment: fixed, fixed, fixed;
-        font-family: var(--sans);
-        font-size: 16px;
+        background: var(--bg);
+        font-family: var(--serif);
+        font-size: 16.5px;
         line-height: 1.65;
         -webkit-font-smoothing: antialiased;
         text-rendering: optimizeLegibility;
       }
 
       ::selection {
-        background: var(--forest);
-        color: var(--cream);
+        background: var(--accent);
+        color: #ffffff;
       }
 
       a {
-        color: var(--copper);
-        text-underline-offset: 0.18em;
+        color: var(--accent);
+        text-underline-offset: 0.16em;
         text-decoration-thickness: 1px;
       }
 
       a:hover {
-        color: var(--forest);
+        color: var(--accent-dark);
       }
 
       :focus-visible {
-        outline: 2px solid var(--copper);
+        outline: 2px solid var(--accent);
         outline-offset: 3px;
       }
 
@@ -115,17 +101,18 @@
         left: 1rem;
         top: -5rem;
         z-index: 200;
-        padding: 0.75rem 1rem;
-        background: var(--forest);
-        color: var(--cream);
-        font-size: 0.9rem;
+        padding: 0.7rem 1rem;
+        background: var(--accent);
+        color: #ffffff;
+        font-family: var(--sans);
+        font-size: 0.85rem;
         text-decoration: none;
         transition: top 0.18s ease;
       }
 
       .skip-link:focus {
         top: 1rem;
-        color: var(--cream);
+        color: #ffffff;
       }
 
       /* ---------- Header ---------- */
@@ -133,20 +120,14 @@
         position: sticky;
         top: 0;
         z-index: 100;
-        background: rgba(246, 241, 230, 0.93);
+        background: var(--bg);
         border-bottom: 1px solid var(--line);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-      }
-
-      .site-header.is-scrolled {
-        box-shadow: 0 10px 34px rgba(22, 36, 30, 0.08);
       }
 
       .header-inner {
         position: relative;
-        width: min(calc(100% - 3rem), var(--max));
-        min-height: 4.4rem;
+        width: min(calc(100% - 2.5rem), var(--max));
+        min-height: 3.65rem;
         margin: 0 auto;
         display: flex;
         align-items: center;
@@ -156,54 +137,37 @@
       .brand {
         display: inline-flex;
         align-items: center;
-        gap: 0.75rem;
         min-width: 0;
         color: var(--ink);
         text-decoration: none;
       }
 
       .brand:hover {
-        color: var(--forest);
-      }
-
-      .monogram {
-        flex: 0 0 auto;
-        width: 2.25rem;
-        height: 2.25rem;
-        display: grid;
-        place-items: center;
-        border: 1px solid var(--forest);
-        border-radius: 50%;
-        background: var(--cream);
-        color: var(--forest);
-        font-family: var(--serif);
-        font-size: 0.88rem;
-        font-weight: 700;
-        letter-spacing: 0.02em;
+        color: var(--ink);
       }
 
       .brand-text {
         display: flex;
         flex-direction: column;
         min-width: 0;
-        line-height: 1.1;
+        line-height: 1.2;
       }
 
       .brand-name {
         font-family: var(--serif);
         font-size: 1.02rem;
         font-weight: 600;
-        letter-spacing: 0.01em;
+        letter-spacing: 0;
         white-space: nowrap;
       }
 
       .brand-role {
-        margin-top: 0.25rem;
+        margin-top: 0.18rem;
         color: var(--muted);
-        font-family: var(--mono);
-        font-size: 0.58rem;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
+        font-family: var(--sans);
+        font-size: 0.66rem;
+        font-weight: 400;
+        letter-spacing: 0.02em;
         white-space: nowrap;
       }
 
@@ -211,62 +175,61 @@
         margin-left: auto;
         display: flex;
         align-items: center;
-        gap: 1.15rem;
+        gap: 1.05rem;
       }
 
       .site-nav a {
-        padding: 0.35rem 0;
+        padding: 0.3rem 0;
         border-bottom: 1px solid transparent;
-        color: var(--ink-soft);
-        font-size: 0.72rem;
-        font-weight: 600;
-        letter-spacing: 0.1em;
+        color: var(--muted);
+        font-family: var(--sans);
+        font-size: 0.76rem;
+        font-weight: 500;
+        letter-spacing: 0;
         text-decoration: none;
-        text-transform: uppercase;
       }
 
       .site-nav a:hover {
-        border-color: var(--copper);
-        color: var(--copper);
+        border-color: var(--accent);
+        color: var(--accent);
       }
 
       .site-nav a[aria-current="true"] {
-        border-color: var(--forest);
-        color: var(--forest);
+        border-color: var(--accent);
+        color: var(--accent);
       }
 
       .site-nav .nav-cv {
-        margin-left: 0.15rem;
-        padding: 0.42rem 0.72rem;
-        border: 1px solid var(--forest);
-        color: var(--forest);
+        margin-left: 0.1rem;
+        padding: 0.3rem 0.58rem;
+        border: 1px solid var(--accent);
+        color: var(--accent);
       }
 
       .site-nav .nav-cv:hover {
-        background: var(--forest);
-        border-color: var(--forest);
-        color: var(--cream);
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
       }
 
       .nav-toggle {
         display: none;
         margin-left: auto;
         align-items: center;
-        gap: 0.55rem;
-        padding: 0.42rem 0.6rem;
+        gap: 0.5rem;
+        padding: 0.38rem 0.55rem;
         border: 1px solid var(--line-strong);
         border-radius: 2px;
-        background: var(--cream);
-        color: var(--forest);
-        font-family: var(--mono);
-        font-size: 0.62rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
+        background: var(--surface);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 0.72rem;
         cursor: pointer;
       }
 
       .nav-toggle:hover {
-        border-color: var(--forest);
+        border-color: var(--accent);
+        color: var(--accent);
       }
 
       .nav-toggle-bars {
@@ -298,35 +261,27 @@
 
       /* ---------- Page frame ---------- */
       .page {
-        width: min(calc(100% - 3rem), var(--max));
+        width: min(calc(100% - 2.5rem), var(--max));
         margin: 0 auto;
-        padding: 3.5rem 0 0;
+        padding: 2.6rem 0 0;
         display: grid;
-        grid-template-columns: 280px minmax(0, 1fr);
-        gap: clamp(2.5rem, 6vw, 5rem);
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: clamp(2rem, 5vw, 4rem);
         align-items: start;
       }
 
       .profile-rail {
         position: sticky;
-        top: 6rem;
+        top: 5rem;
       }
 
       .portrait {
-        position: relative;
-        margin: 0 0 1.5rem;
-        padding: 0.55rem;
-        background: var(--cream);
+        width: 100%;
+        max-width: 180px;
+        margin: 0 0 1.25rem;
+        padding: 0;
+        background: var(--surface);
         border: 1px solid var(--line);
-        box-shadow: 10px 10px 0 var(--paper-deep);
-      }
-
-      .portrait::after {
-        content: "";
-        position: absolute;
-        inset: 0.55rem;
-        border: 1px solid rgba(23, 60, 49, 0.16);
-        pointer-events: none;
       }
 
       .portrait img {
@@ -335,87 +290,71 @@
         height: auto;
         aspect-ratio: 1 / 1;
         object-fit: cover;
-        filter: saturate(0.92) contrast(1.02);
-      }
-
-      .rail-kicker {
-        margin: 0 0 0.35rem;
-        color: var(--copper);
-        font-family: var(--mono);
-        font-size: 0.61rem;
-        letter-spacing: 0.18em;
-        text-transform: uppercase;
       }
 
       .rail-role {
-        margin: 0 0 0.5rem;
-        color: var(--forest);
+        margin: 0 0 0.25rem;
+        color: var(--ink);
         font-family: var(--serif);
-        font-size: 1.22rem;
+        font-size: 1.02rem;
         font-weight: 600;
-        line-height: 1.28;
+        line-height: 1.35;
       }
 
       .rail-affil,
       .rail-location {
         margin: 0;
         color: var(--ink-soft);
-        font-size: 0.88rem;
+        font-family: var(--sans);
+        font-size: 0.84rem;
         line-height: 1.5;
       }
 
       .rail-location {
+        margin-top: 0.15rem;
         color: var(--muted);
       }
 
       .rail-section {
-        margin-top: 1.35rem;
-        padding-top: 1.1rem;
+        margin-top: 1.1rem;
+        padding-top: 0.9rem;
         border-top: 1px solid var(--line);
       }
 
       .rail-label {
         margin: 0;
         color: var(--muted);
-        font-family: var(--mono);
-        font-size: 0.6rem;
-        letter-spacing: 0.16em;
+        font-family: var(--sans);
+        font-size: 0.61rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
         text-transform: uppercase;
       }
 
       .contact-list {
-        margin: 0.55rem 0 0;
+        margin: 0.5rem 0 0;
         padding: 0;
         display: grid;
-        gap: 0.35rem;
+        gap: 0.24rem;
         list-style: none;
       }
 
       .contact-list a {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
         color: var(--ink-soft);
-        font-size: 0.88rem;
+        font-family: var(--sans);
+        font-size: 0.82rem;
+        line-height: 1.5;
         text-decoration: none;
-      }
-
-      .contact-list a::before {
-        content: "";
-        flex: 0 0 auto;
-        width: 0.34rem;
-        height: 0.34rem;
-        border-radius: 50%;
-        background: var(--copper);
+        overflow-wrap: anywhere;
       }
 
       .contact-list a:hover {
-        color: var(--copper);
+        color: var(--accent);
         text-decoration: underline;
       }
 
       .rail-actions {
-        margin-top: 1.35rem;
+        margin-top: 1.1rem;
       }
 
       .btn {
@@ -424,146 +363,111 @@
         justify-content: space-between;
         gap: 1rem;
         width: 100%;
-        padding: 0.68rem 0.85rem;
-        border: 1px solid var(--forest);
+        max-width: 180px;
+        padding: 0.42rem 0.58rem;
+        border: 1px solid var(--accent);
         border-radius: 2px;
-        background: var(--forest);
-        color: var(--cream);
-        font-family: var(--mono);
-        font-size: 0.68rem;
-        letter-spacing: 0.1em;
+        background: transparent;
+        color: var(--accent);
+        font-family: var(--sans);
+        font-size: 0.76rem;
+        font-weight: 500;
         text-decoration: none;
-        text-transform: uppercase;
       }
 
       .btn:hover {
-        background: var(--forest-soft);
+        background: var(--accent);
         color: #ffffff;
       }
 
       .btn span {
-        font-size: 0.9rem;
+        font-size: 0.88rem;
         line-height: 1;
       }
 
       /* ---------- Intro ---------- */
       .intro {
-        padding: 0.2rem 0 2.7rem;
+        padding: 0.2rem 0 2rem;
         border-bottom: 1px solid var(--line);
       }
 
       .eyebrow {
-        margin: 0 0 1rem;
-        color: var(--copper);
-        font-family: var(--mono);
-        font-size: 0.65rem;
-        letter-spacing: 0.17em;
+        margin: 0 0 0.55rem;
+        color: var(--accent);
+        font-family: var(--sans);
+        font-size: 0.66rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
         line-height: 1.5;
         text-transform: uppercase;
       }
 
       .intro h1 {
-        margin: 0 0 1.15rem;
-        color: var(--forest);
+        margin: 0;
+        color: var(--ink);
         font-family: var(--serif);
-        font-size: clamp(2.7rem, 6vw, 4.7rem);
+        font-size: clamp(1.65rem, 3.4vw, 1.95rem);
         font-weight: 600;
-        letter-spacing: -0.035em;
-        line-height: 0.98;
+        letter-spacing: -0.01em;
+        line-height: 1.2;
         text-wrap: balance;
       }
 
       .lede {
-        max-width: 44rem;
-        margin: 0;
+        max-width: 42rem;
+        margin: 0.75rem 0 0;
         color: var(--ink-soft);
         font-family: var(--serif);
-        font-size: clamp(1.18rem, 2.4vw, 1.5rem);
-        line-height: 1.48;
+        font-size: 1.02rem;
+        line-height: 1.65;
       }
 
-      .intro-meta {
-        margin-top: 1.4rem;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
+      .intro-focus {
+        max-width: 42rem;
+        margin: 0.9rem 0 0;
+        color: var(--muted);
+        font-family: var(--sans);
+        font-size: 0.8rem;
+        line-height: 1.55;
       }
 
-      .chip {
-        display: inline-flex;
-        align-items: center;
-        padding: 0.28rem 0.62rem;
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        background: rgba(251, 248, 241, 0.72);
-        color: var(--ink-soft);
-        font-family: var(--mono);
-        font-size: 0.65rem;
-        letter-spacing: 0.04em;
+      .focus-label {
+        margin-right: 0.35rem;
+        color: var(--ink);
+        font-weight: 600;
       }
 
       /* ---------- Sections ---------- */
       .section {
-        padding-top: 3.35rem;
-        scroll-margin-top: 6rem;
+        padding-top: 2.6rem;
+        scroll-margin-top: 4.5rem;
       }
 
       .section-head {
-        display: flex;
-        align-items: flex-end;
-        gap: 0.9rem;
-        margin-bottom: 1.5rem;
-        padding-bottom: 0.7rem;
+        margin-bottom: 1rem;
+        padding-bottom: 0.42rem;
         border-bottom: 1px solid var(--line);
-      }
-
-      .section-index {
-        padding-bottom: 0.22rem;
-        color: var(--copper);
-        font-family: var(--mono);
-        font-size: 0.64rem;
-        letter-spacing: 0.15em;
       }
 
       .section-head h2 {
         margin: 0;
-        color: var(--forest);
+        color: var(--ink);
         font-family: var(--serif);
-        font-size: clamp(1.65rem, 3.4vw, 2.15rem);
+        font-size: 1.32rem;
         font-weight: 600;
-        letter-spacing: -0.02em;
-        line-height: 1.1;
-      }
-
-      .section-aside {
-        margin-left: auto;
-        padding-bottom: 0.28rem;
-        color: var(--muted);
-        font-family: var(--mono);
-        font-size: 0.6rem;
-        letter-spacing: 0.11em;
-        text-align: right;
-        text-transform: uppercase;
+        letter-spacing: -0.005em;
+        line-height: 1.25;
       }
 
       .subhead {
-        display: flex;
-        align-items: center;
-        gap: 0.8rem;
-        margin: 2rem 0 0.15rem;
+        margin: 1.7rem 0 0.2rem;
         color: var(--muted);
-        font-family: var(--mono);
-        font-size: 0.64rem;
-        font-weight: 500;
-        letter-spacing: 0.15em;
+        font-family: var(--sans);
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        line-height: 1.5;
         text-transform: uppercase;
-      }
-
-      .subhead::after {
-        content: "";
-        flex: 1;
-        height: 1px;
-        background: var(--line);
       }
 
       /* ---------- Research ---------- */
@@ -574,31 +478,16 @@
       }
 
       .interest-item {
-        display: grid;
-        grid-template-columns: 2.7rem minmax(0, 1fr);
-        gap: 1rem;
-        padding: 1.35rem 0;
+        padding: 1rem 0;
         border-bottom: 1px solid var(--line);
       }
 
-      .interest-item:first-child {
-        border-top: 1px solid var(--line);
-      }
-
-      .interest-num {
-        padding-top: 0.22rem;
-        color: var(--copper);
-        font-family: var(--mono);
-        font-size: 0.68rem;
-        letter-spacing: 0.08em;
-      }
-
       .interest-item h3 {
-        margin: 0 0 0.28rem;
-        color: var(--forest);
+        margin: 0 0 0.2rem;
+        color: var(--ink);
+        font-family: var(--serif);
         font-size: 1rem;
-        font-weight: 650;
-        letter-spacing: -0.005em;
+        font-weight: 600;
         line-height: 1.4;
       }
 
@@ -609,68 +498,41 @@
         line-height: 1.62;
       }
 
-      /* ---------- Timeline ---------- */
-      .timeline {
-        position: relative;
+      /* ---------- Experience and education ---------- */
+      .entry-list {
         margin: 0;
-        padding: 0 0 0 1.45rem;
+        padding: 0;
         list-style: none;
       }
 
-      .timeline::before {
-        content: "";
-        position: absolute;
-        left: 0.26rem;
-        top: 0.5rem;
-        bottom: 0.4rem;
-        width: 1px;
-        background: var(--line-strong);
-      }
-
-      .timeline li {
-        position: relative;
-        padding: 0 0 1.6rem;
-      }
-
-      .timeline li:last-child {
-        padding-bottom: 0.15rem;
-      }
-
-      .timeline li::before {
-        content: "";
-        position: absolute;
-        left: -1.45rem;
-        top: 0.42rem;
-        width: 0.55rem;
-        height: 0.55rem;
-        border: 2px solid var(--copper);
-        border-radius: 50%;
-        background: var(--paper);
-        box-shadow: 0 0 0 4px var(--paper);
+      .entry-list li {
+        padding: 0.8rem 0;
+        border-bottom: 1px solid var(--line);
       }
 
       .period {
-        margin: 0 0 0.28rem;
-        color: var(--copper);
-        font-family: var(--mono);
-        font-size: 0.64rem;
-        letter-spacing: 0.1em;
+        margin: 0 0 0.18rem;
+        color: var(--muted);
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.01em;
         line-height: 1.5;
-        text-transform: uppercase;
       }
 
-      .timeline .org {
+      .entry-list .org {
         margin: 0;
         color: var(--ink);
-        font-size: 1.02rem;
-        font-weight: 650;
+        font-family: var(--serif);
+        font-size: 1rem;
+        font-weight: 600;
         line-height: 1.4;
       }
 
-      .timeline .role {
-        margin: 0.12rem 0 0;
+      .entry-list .role {
+        margin: 0.08rem 0 0;
         color: var(--ink-soft);
-        font-size: 0.93rem;
+        font-size: 0.92rem;
         line-height: 1.55;
       }
 
@@ -682,36 +544,39 @@
 
       .pub-item {
         display: grid;
-        grid-template-columns: 4rem minmax(0, 1fr);
-        gap: 1.2rem;
-        padding: 1.35rem 0 1.55rem;
+        grid-template-columns: 3.2rem minmax(0, 1fr);
+        gap: 1rem;
+        padding: 1.05rem 0 1.15rem;
         border-bottom: 1px solid var(--line);
       }
 
       .pub-year {
         margin: 0;
-        padding-top: 0.22rem;
-        color: var(--copper);
-        font-family: var(--mono);
-        font-size: 0.7rem;
-        letter-spacing: 0.07em;
+        padding-top: 0.2rem;
+        color: var(--accent);
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        line-height: 1.5;
       }
 
       .pub-title {
-        margin: 0 0 0.35rem;
+        margin: 0 0 0.25rem;
         color: var(--ink);
         font-family: var(--serif);
-        font-size: 1.14rem;
+        font-size: 1.04rem;
         font-weight: 600;
-        letter-spacing: -0.005em;
-        line-height: 1.4;
+        letter-spacing: 0;
+        line-height: 1.42;
         text-wrap: pretty;
       }
 
       .pub-venue {
         margin: 0;
         color: var(--muted);
-        font-size: 0.89rem;
+        font-family: var(--sans);
+        font-size: 0.84rem;
         line-height: 1.55;
       }
 
@@ -720,40 +585,37 @@
       }
 
       .pub-actions {
-        margin-top: 0.7rem;
+        margin-top: 0.45rem;
         display: flex;
         flex-wrap: wrap;
-        gap: 0.42rem;
+        gap: 0.9rem;
       }
 
       .action {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.35rem;
-        padding: 0.25rem 0.58rem;
-        border: 1px solid var(--line-strong);
-        border-radius: 2px;
-        background: var(--cream);
-        color: var(--forest);
-        font-family: var(--mono);
-        font-size: 0.63rem;
-        letter-spacing: 0.07em;
+        display: inline;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        color: var(--accent);
+        font-family: var(--sans);
+        font-size: 0.78rem;
+        font-weight: 500;
         line-height: 1.5;
-        text-decoration: none;
-        text-transform: uppercase;
+        text-decoration: underline;
+        text-underline-offset: 0.16em;
         cursor: pointer;
       }
 
       .action:hover {
-        border-color: var(--forest);
-        background: var(--forest);
-        color: var(--cream);
+        color: var(--accent-dark);
       }
 
       .action::after {
         content: "\2197";
         font-size: 0.72rem;
         line-height: 1;
+        text-decoration: none;
       }
 
       button.action::after {
@@ -761,14 +623,13 @@
       }
 
       .abstract-panel {
-        margin-top: 0.85rem;
-        padding: 1rem 1.1rem;
-        border: 1px solid var(--line);
-        border-left: 3px solid var(--copper);
-        background: rgba(251, 248, 241, 0.92);
+        margin: 0.55rem 0 0;
+        padding: 0.75rem 0.9rem;
+        border-left: 2px solid var(--accent);
+        background: #f6f5f1;
         color: var(--ink-soft);
-        font-size: 0.92rem;
-        line-height: 1.66;
+        font-size: 0.9rem;
+        line-height: 1.62;
       }
 
       .abstract-panel p {
@@ -783,28 +644,11 @@
       }
 
       .honor-list li {
-        display: grid;
-        grid-template-columns: 0.9rem minmax(0, 1fr);
-        gap: 0.85rem;
-        padding: 0.78rem 0;
+        padding: 0.65rem 0;
         border-bottom: 1px solid var(--line);
         color: var(--ink-soft);
-        font-size: 0.94rem;
+        font-size: 0.92rem;
         line-height: 1.55;
-      }
-
-      .honor-list li:first-child {
-        border-top: 1px solid var(--line);
-      }
-
-      .honor-marker {
-        position: relative;
-        top: 0.56rem;
-        display: block;
-        width: 0.45rem;
-        height: 0.45rem;
-        border: 1px solid var(--copper);
-        transform: rotate(45deg);
       }
 
       /* ---------- Skills ---------- */
@@ -815,34 +659,31 @@
 
       .skill-row {
         display: grid;
-        grid-template-columns: 10.5rem minmax(0, 1fr);
-        gap: 1.2rem;
-        padding: 0.9rem 0;
+        grid-template-columns: 9.5rem minmax(0, 1fr);
+        gap: 1rem;
+        padding: 0.65rem 0;
         border-bottom: 1px solid var(--line);
       }
 
-      .skill-row:first-child {
-        border-top: 1px solid var(--line);
-      }
-
       .skill-row dt {
-        color: var(--forest);
-        font-size: 0.84rem;
-        font-weight: 650;
+        color: var(--ink);
+        font-family: var(--serif);
+        font-size: 0.88rem;
+        font-weight: 600;
         line-height: 1.55;
       }
 
       .skill-row dd {
         margin: 0;
         color: var(--ink-soft);
-        font-size: 0.92rem;
+        font-size: 0.9rem;
         line-height: 1.6;
       }
 
       /* ---------- Footer ---------- */
       .site-footer {
-        margin-top: 4.5rem;
-        padding: 1.35rem 0 2.2rem;
+        margin-top: 3.2rem;
+        padding: 1.1rem 0 2rem;
         border-top: 1px solid var(--line);
         display: flex;
         flex-wrap: wrap;
@@ -850,7 +691,8 @@
         justify-content: space-between;
         gap: 0.8rem 1.5rem;
         color: var(--muted);
-        font-size: 0.8rem;
+        font-family: var(--sans);
+        font-size: 0.78rem;
       }
 
       .site-footer p {
@@ -869,70 +711,68 @@
       }
 
       .footer-links a:hover {
-        color: var(--copper);
+        color: var(--accent);
         text-decoration: underline;
       }
 
       /* ---------- Responsive ---------- */
-      @media (max-width: 980px) {
+      @media (max-width: 900px) {
         .page {
           grid-template-columns: minmax(0, 1fr);
-          gap: 2.7rem;
-          padding-top: 2.4rem;
+          gap: 2.2rem;
+          padding-top: 2.2rem;
         }
 
         .profile-rail {
           position: static;
           display: grid;
-          grid-template-columns: 180px minmax(0, 1fr);
-          gap: 1.6rem;
+          grid-template-columns: 150px minmax(0, 1fr);
+          gap: 1.5rem;
           align-items: start;
-          padding-bottom: 2rem;
+          padding-bottom: 1.5rem;
           border-bottom: 1px solid var(--line);
         }
 
         .portrait {
+          max-width: 150px;
           margin: 0;
-          box-shadow: 8px 8px 0 var(--paper-deep);
         }
 
         .rail-section {
-          margin-top: 1rem;
-          padding-top: 0.95rem;
+          margin-top: 0.9rem;
+          padding-top: 0.8rem;
         }
 
         .rail-actions {
-          margin-top: 1rem;
-          max-width: 18rem;
+          margin-top: 0.9rem;
         }
 
         .contact-list {
           display: flex;
           flex-wrap: wrap;
-          gap: 0.4rem 1.25rem;
+          gap: 0.35rem 1.15rem;
         }
       }
 
-      @media (max-width: 940px) {
+      @media (max-width: 860px) {
         .nav-toggle {
           display: inline-flex;
         }
 
         .site-nav {
           position: absolute;
-          top: calc(100% + 0.45rem);
+          top: calc(100% + 0.3rem);
           left: 0;
           right: 0;
           z-index: 120;
           display: none;
           margin: 0;
-          padding: 0.45rem;
+          padding: 0.35rem;
           flex-direction: column;
           align-items: stretch;
           gap: 0;
           border: 1px solid var(--line);
-          background: var(--cream);
-          box-shadow: 0 20px 44px rgba(22, 36, 30, 0.16);
+          background: var(--bg);
         }
 
         .site-nav.is-open {
@@ -940,7 +780,7 @@
         }
 
         .site-nav a {
-          padding: 0.7rem 0.75rem;
+          padding: 0.65rem 0.7rem;
           border-bottom: 1px solid var(--line);
         }
 
@@ -950,19 +790,19 @@
 
         .site-nav a[aria-current="true"] {
           border-bottom-color: var(--line);
-          background: rgba(23, 60, 49, 0.06);
+          background: #f2f1ec;
         }
 
         .site-nav .nav-cv {
-          margin: 0.45rem 0 0;
+          margin: 0.35rem 0 0;
           text-align: center;
         }
       }
 
-      @media (max-width: 680px) {
+      @media (max-width: 620px) {
         .header-inner,
         .page {
-          width: calc(100% - 2rem);
+          width: calc(100% - 1.5rem);
         }
 
         .brand-role {
@@ -971,11 +811,11 @@
 
         .profile-rail {
           grid-template-columns: minmax(0, 1fr);
-          gap: 1.3rem;
+          gap: 1.15rem;
         }
 
         .portrait {
-          max-width: 190px;
+          max-width: 150px;
         }
 
         .contact-list {
@@ -984,37 +824,21 @@
         }
 
         .intro h1 {
-          font-size: clamp(2.45rem, 12vw, 3.4rem);
-        }
-
-        .section-head {
-          flex-wrap: wrap;
-          row-gap: 0.25rem;
-        }
-
-        .section-aside {
-          width: 100%;
-          margin-left: 0;
-          text-align: left;
+          font-size: 1.55rem;
         }
 
         .pub-item {
           grid-template-columns: minmax(0, 1fr);
-          gap: 0.25rem;
+          gap: 0.15rem;
         }
 
         .pub-year {
           padding-top: 0;
         }
 
-        .interest-item {
-          grid-template-columns: 2.1rem minmax(0, 1fr);
-          gap: 0.65rem;
-        }
-
         .skill-row {
           grid-template-columns: minmax(0, 1fr);
-          gap: 0.18rem;
+          gap: 0.15rem;
         }
 
         .site-footer {
@@ -1026,7 +850,7 @@
         }
       }
 
-      @media (min-width: 981px) and (max-height: 780px) {
+      @media (min-width: 901px) and (max-height: 760px) {
         .profile-rail {
           position: static;
         }
@@ -1056,7 +880,7 @@
         .skip-link,
         .site-header,
         .rail-actions,
-        .intro-meta,
+        .intro-focus,
         .pub-actions,
         .site-footer .footer-links {
           display: none !important;
@@ -1078,18 +902,13 @@
         }
 
         .portrait {
-          width: 110px;
+          width: 100px;
+          max-width: 100px;
           margin: 0;
-          padding: 0.3rem;
-          box-shadow: none;
-        }
-
-        .portrait::after {
-          display: none;
         }
 
         .section {
-          padding-top: 1.5rem;
+          padding-top: 1.2rem;
           break-inside: avoid;
         }
 
@@ -1098,11 +917,11 @@
         }
 
         .intro h1 {
-          font-size: 28pt;
+          font-size: 22pt;
         }
 
         .lede {
-          font-size: 12pt;
+          font-size: 11.5pt;
         }
 
         a {
@@ -1186,7 +1005,6 @@
     <header class="site-header" id="top">
       <div class="header-inner">
         <a class="brand" href="#top" aria-label="Nguyen Luong Gia Bao — top of page">
-          <span class="monogram" aria-hidden="true">GB</span>
           <span class="brand-text">
             <span class="brand-name">Nguyen Luong Gia Bao</span>
             <span class="brand-role">Financial Technology · VNU-HCM</span>
@@ -1239,7 +1057,6 @@
         </figure>
 
         <div class="rail-body">
-          <p class="rail-kicker">Academic profile</p>
           <p class="rail-role">Undergraduate Researcher in Financial Technology</p>
           <p class="rail-affil">University of Economics and Law, VNU-HCM</p>
           <p class="rail-location">Ho Chi Minh City, Vietnam</p>
@@ -1289,76 +1106,59 @@
             VNU-HCM. Research in asset pricing, market behavior, financial engineering, and market
             design.
           </p>
-          <div class="intro-meta" aria-label="Research areas">
-            <span class="chip">Asset pricing</span>
-            <span class="chip">Market microstructure</span>
-            <span class="chip">Applied AI</span>
-            <span class="chip">Market design</span>
-          </div>
+          <p class="intro-focus">
+            <span class="focus-label">Research areas</span>
+            Asset pricing · Market microstructure · Applied AI · Market design
+          </p>
         </section>
 
         <section class="section" id="education" aria-labelledby="education-title">
           <div class="section-head">
-            <span class="section-index" aria-hidden="true">01</span>
             <h2 id="education-title">Education</h2>
-            <span class="section-aside">2023 — 2027</span>
           </div>
 
-          <ol class="timeline">
+          <ul class="entry-list">
             <li>
               <p class="period">2023 — 2027</p>
               <p class="org">University of Economics and Law, VNU-HCM</p>
               <p class="role">B.Sc. in Financial Technology</p>
             </li>
-          </ol>
+          </ul>
         </section>
 
         <section class="section" id="research" aria-labelledby="research-title">
           <div class="section-head">
-            <span class="section-index" aria-hidden="true">02</span>
             <h2 id="research-title">Research Interests</h2>
-            <span class="section-aside">Three streams</span>
           </div>
 
-          <ol class="interest-list">
+          <ul class="interest-list">
             <li class="interest-item">
-              <span class="interest-num" aria-hidden="true">01</span>
-              <div>
-                <h3>Asset Pricing, Market Behavior &amp; Market Microstructure</h3>
-                <p>
-                  Empirical asset pricing, causal inference, policy transmission, and high-frequency
-                  market analysis
-                </p>
-              </div>
+              <h3>Asset Pricing, Market Behavior &amp; Market Microstructure</h3>
+              <p>
+                Empirical asset pricing, causal inference, policy transmission, and high-frequency
+                market analysis
+              </p>
             </li>
             <li class="interest-item">
-              <span class="interest-num" aria-hidden="true">02</span>
-              <div>
-                <h3>Financial Engineering &amp; Applied AI</h3>
-                <p>
-                  Portfolio optimization, risk management, deep learning, reinforcement learning,
-                  and graph neural networks
-                </p>
-              </div>
+              <h3>Financial Engineering &amp; Applied AI</h3>
+              <p>
+                Portfolio optimization, risk management, deep learning, reinforcement learning, and
+                graph neural networks
+              </p>
             </li>
             <li class="interest-item">
-              <span class="interest-num" aria-hidden="true">03</span>
-              <div>
-                <h3>Algorithmic Game Theory &amp; Market Design</h3>
-                <p>
-                  Equilibrium computation in continuous double auctions, mechanism design, and
-                  multi-agent learning with realistic market frictions
-                </p>
-              </div>
+              <h3>Algorithmic Game Theory &amp; Market Design</h3>
+              <p>
+                Equilibrium computation in continuous double auctions, mechanism design, and
+                multi-agent learning with realistic market frictions
+              </p>
             </li>
-          </ol>
+          </ul>
         </section>
 
         <section class="section" id="publications" aria-labelledby="publications-title">
           <div class="section-head">
-            <span class="section-index" aria-hidden="true">03</span>
             <h2 id="publications-title">Publications</h2>
-            <span class="section-aside">Journals &amp; conferences</span>
           </div>
 
           <h3 class="subhead" id="journals">Journals</h3>
@@ -1371,7 +1171,9 @@
                   Impact of Margin Cuts on Stock Returns and Trading Value: Evidence from the
                   Vietnamese Stock Market (with Ha Quoc Hung, Vo Pham Anh Khoa and Ngo Phu Thanh)
                 </h4>
-                <p class="pub-venue"><em>Journal of Economics and Finance</em>, 2025</p>
+                <p class="pub-venue">
+                  <em>Journal of Economics and Finance</em> (ESCI Q2, IF: 1.7), 2025
+                </p>
                 <div class="pub-actions">
                   <button
                     class="action abstract-btn"
@@ -1417,7 +1219,8 @@
                   from Six ASEAN Technology Markets (with Ngo Phu Thanh)
                 </h4>
                 <p class="pub-venue">
-                  <em>International Journal of Economics and Business Research</em>, 2026
+                  <em>International Journal of Economics and Business Research</em> (Scopus Q4),
+                  2026
                 </p>
                 <div class="pub-actions">
                   <button
@@ -1459,8 +1262,8 @@
                   and Regime-Adaptive Graph Learning (with Ngo Phu Thanh)
                 </h4>
                 <p class="pub-venue">
-                  <em>International Journal of Computational Economics and Econometrics</em>,
-                  accepted, 2026
+                  <em>International Journal of Computational Economics and Econometrics</em> (ESCI
+                  Q4, IF: 0.5), 2026
                 </p>
                 <div class="pub-actions">
                   <button
@@ -1662,13 +1465,11 @@
 
         <section class="section" id="experience" aria-labelledby="experience-title">
           <div class="section-head">
-            <span class="section-index" aria-hidden="true">04</span>
             <h2 id="experience-title">Experience</h2>
-            <span class="section-aside">Research &amp; industry</span>
           </div>
 
           <h3 class="subhead" id="research-experience">Research Experience</h3>
-          <ol class="timeline">
+          <ul class="entry-list">
             <li>
               <p class="period">Aug 2026 — present</p>
               <p class="org">51Labs (research hub of Miquant)</p>
@@ -1679,10 +1480,10 @@
               <p class="org">National Yang Ming Chiao Tung University</p>
               <p class="role">Research Intern (accepted), Economics and Computing Laboratory</p>
             </li>
-          </ol>
+          </ul>
 
           <h3 class="subhead" id="industry-experience">Industry Experience</h3>
-          <ol class="timeline">
+          <ul class="entry-list">
             <li>
               <p class="period">Oct 2025 — present</p>
               <p class="org">Miquant</p>
@@ -1698,55 +1499,30 @@
               <p class="org">Vikki Digital Bank</p>
               <p class="role">Risk Consultant</p>
             </li>
-          </ol>
+          </ul>
         </section>
 
         <section class="section" id="honors" aria-labelledby="honors-title">
           <div class="section-head">
-            <span class="section-index" aria-hidden="true">05</span>
             <h2 id="honors-title">Honors</h2>
-            <span class="section-aside">Selected recognition</span>
           </div>
 
           <ul class="honor-list">
+            <li>Honorable Mention in Scientific Research, University of Economics and Law, 2026</li>
+            <li>Gold Level, WorldQuant BRAIN, 2025</li>
+            <li>Top 10, Data Science Competition, 2025</li>
             <li>
-              <span class="honor-marker" aria-hidden="true"></span>
-              <span
-                >Honorable Mention in Scientific Research, University of Economics and Law,
-                2026</span
-              >
+              Student of 5 Merits, Faculty of Finance and Banking, University of Economics and Law,
+              2024
             </li>
-            <li>
-              <span class="honor-marker" aria-hidden="true"></span>
-              <span>Gold Level, WorldQuant BRAIN, 2025</span>
-            </li>
-            <li>
-              <span class="honor-marker" aria-hidden="true"></span>
-              <span>Top 10, Data Science Competition, 2025</span>
-            </li>
-            <li>
-              <span class="honor-marker" aria-hidden="true"></span>
-              <span>
-                Student of 5 Merits, Faculty of Finance and Banking, University of Economics and
-                Law, 2024
-              </span>
-            </li>
-            <li>
-              <span class="honor-marker" aria-hidden="true"></span>
-              <span>Top 12, Business Intelligence Competition Season 8, 2024</span>
-            </li>
-            <li>
-              <span class="honor-marker" aria-hidden="true"></span>
-              <span>Top 9, SAP ERPSIM Student Competition, 2024</span>
-            </li>
+            <li>Top 12, Business Intelligence Competition Season 8, 2024</li>
+            <li>Top 9, SAP ERPSIM Student Competition, 2024</li>
           </ul>
         </section>
 
         <section class="section" id="skills" aria-labelledby="skills-title">
           <div class="section-head">
-            <span class="section-index" aria-hidden="true">06</span>
             <h2 id="skills-title">Skills</h2>
-            <span class="section-aside">Methods &amp; tools</span>
           </div>
 
           <dl class="skill-list">

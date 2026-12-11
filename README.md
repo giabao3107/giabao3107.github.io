@@ -36,8 +36,8 @@ The visual design and interaction patterns are adapted from
 [khanhtq29vn/khanhtq29vn.github.io](https://github.com/khanhtq29vn/khanhtq29vn.github.io),
 Copyright (c) 2026 Khanh Quoc Tran, released under the MIT License.
 
-The upstream MIT notice is preserved in [`LICENSE`](LICENSE), and attribution is also shown in the
-site footer. All biographical text, the photograph, the CV, publication metadata, and other personal
+The upstream MIT notice is preserved in [`LICENSE`](LICENSE), and the attribution above is retained.
+All biographical text, the photograph, the CV, publication metadata, and other personal
 content belong to Nguyen Luong Gia Bao and are not licensed for reuse.
 
 ## GitHub Pages
